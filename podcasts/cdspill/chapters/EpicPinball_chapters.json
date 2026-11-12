@@ -1,0 +1,230 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 30.586,
+      "title": "Velkommen til cd SPILL"
+    },
+    {
+      "startTime": 113.586,
+      "title": "Velkommen til Roar"
+    },
+    {
+      "startTime": 147.269,
+      "title": "X-Arcade Tankstick",
+      "toc": false
+    },
+    {
+      "startTime": 198.31,
+      "title": "Kommentarer fra Incubation"
+    },
+    {
+      "startTime": 208.18,
+      "title": "Battle Isle 2",
+      "toc": false
+    },
+    {
+      "startTime": 240.263,
+      "title": "Battle Chess",
+      "toc": false
+    },
+    {
+      "startTime": 277.517,
+      "title": "Incubation",
+      "toc": false
+    },
+    {
+      "startTime": 298.104,
+      "title": "Dagens spill: Epic Pinball",
+      "url": "https://en.wikipedia.org/wiki/Epic_Pinball"
+    },
+    {
+      "startTime": 389.807,
+      "title": "Sigve sjekket feil spill",
+      "url": "https://en.wikipedia.org/wiki/Full_Tilt!_Pinball"
+    },
+    {
+      "startTime": 559.94,
+      "title": "Flipperspill på PC"
+    },
+    {
+      "startTime": 662.912,
+      "title": "Tech Specs"
+    },
+    {
+      "startTime": 860.312,
+      "title": "Hva går spillet ut på?"
+    },
+    {
+      "startTime": 1092.216,
+      "title": "Kan man tilte?"
+    },
+    {
+      "startTime": 1146.116,
+      "title": "Sticky keys"
+    },
+    {
+      "startTime": 1207.719,
+      "title": "Scrollingen"
+    },
+    {
+      "startTime": 1312.752,
+      "title": "Brettene"
+    },
+    {
+      "startTime": 1340.341,
+      "title": "Android",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 1391.282,
+      "title": "Pot of Gold",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 1515.508,
+      "title": "Excalibur",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 1587.615,
+      "title": "Crash and Burn",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 1666.815,
+      "title": "Magic",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 1758.947,
+      "title": "Jungle Pinball",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 1864.723,
+      "title": "Deep Sea",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 2005.459,
+      "title": "Enigma",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 2096.922,
+      "title": "Cyborgirl",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 2289.37,
+      "title": "Pangaea",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 2445.463,
+      "title": "Space Journey",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 2552.638,
+      "title": "Toy Factory",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 2681.244,
+      "title": "African Safari",
+      "toc": false,
+      "img": null
+    },
+    {
+      "startTime": 2900.337,
+      "title": "Ekte flipperspill"
+    },
+    {
+      "startTime": 3117.642,
+      "title": "Kan man slå ballen hardere?"
+    },
+    {
+      "startTime": 3190.423,
+      "title": "Musikken"
+    },
+    {
+      "startTime": 3330.292,
+      "title": "Tyrian",
+      "toc": false
+    },
+    {
+      "startTime": 3408.626,
+      "title": "Får man kjøpt det idag?",
+      "url": "https://www.gog.com/en/game/epic_pinball_the_complete_collection"
+    },
+    {
+      "startTime": 3436.553,
+      "title": "Har vi vært for strenge?"
+    },
+    {
+      "startTime": 3485.558,
+      "title": "Multiplayer"
+    },
+    {
+      "startTime": 3510.358,
+      "title": "Hvem er Digital Extremes?"
+    },
+    {
+      "startTime": 3610.55,
+      "title": "Kommentarer fra sosiale medier"
+    },
+    {
+      "startTime": 3809.385,
+      "title": "Sammenlignet med Pinball Fantasies"
+    },
+    {
+      "startTime": 3878.399,
+      "title": "Sammenlignet med 3D Pinball Space Cadet",
+      "url": "https://en.wikipedia.org/wiki/Full_Tilt!_Pinball"
+    },
+    {
+      "startTime": 3922.42,
+      "title": "Har det holdt seg?"
+    },
+    {
+      "startTime": 4022.55,
+      "title": "Tilsvarende i dag: Pinball FX",
+      "url": "https://store.steampowered.com/app/2328760/Pinball_FX/"
+    },
+    {
+      "startTime": 4133.875,
+      "title": "Et tips fra Sigve: Nilaus",
+      "url": "https://www.youtube.com/channel/UCD80bzqJh1N7lOqn7n0vKTg"
+    },
+    {
+      "startTime": 4296.452,
+      "title": "Et tips fra Roar: Civilization"
+    },
+    {
+      "startTime": 4402.28,
+      "title": "Shoutouts"
+    },
+    {
+      "startTime": 4478.488,
+      "title": "Neste episode"
+    }
+  ]
+}
