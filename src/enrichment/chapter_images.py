@@ -9,9 +9,13 @@ The order, first match wins:
    a file from the chapter images directory).
 3. A chapter linking to Steam, GOG or Wikipedia gets the game's cover.
 4. The chapter title matches what another episode is about ("Doom II" →
-   the Doom episode): exact, as suffix, as prefix, or the other way round.
+   the Doom episode): exact, as suffix, as prefix, the episode's name as
+   prefix of the title ("Backpacker" → "Backpacker 2"), or the title as the
+   episode's name after a possessive ("Civilization" → "Sid Meier's
+   Civilization").
 5. ``cross_references`` from podcast.toml: phrases followed by another
-   episode's name ("Ligner på Doom").
+   episode's name ("Ligner på Doom"), or patterns capturing it ("Et tips fra
+   Roar: Civilization").
 6. Fuzzy word overlap with another episode's subject.
 
 Steps 4 and 6 suit podcasts where each episode is about one thing (a game),
@@ -22,6 +26,7 @@ Titles are compared case-insensitively, with curly apostrophes made straight.
 
 from __future__ import annotations
 
+import re
 import string
 from typing import Callable, Dict, List, Optional
 
@@ -33,8 +38,8 @@ PODCAST_LOGO = "podcast_logo"
 SPECIAL_IMAGES = {EPISODE_COVER, PREVIOUS_COVER, NEXT_COVER, PODCAST_LOGO}
 
 IMAGE_RULE_KEYS = {"image", "starts_with", "contains", "equals"}
-CROSS_REFERENCE_KEYS = {"starts_with", "contains", "match", "unless_contains"}
-CROSS_REFERENCE_MATCHES = {"exact", "contains", "words"}
+CROSS_REFERENCE_KEYS = {"starts_with", "contains", "pattern", "match", "unless_contains"}
+CROSS_REFERENCE_MATCHES = {"exact", "contains", "words", "subject"}
 
 # Returned by a cross-reference rule to stop matching this chapter altogether
 _STOP = object()
@@ -93,6 +98,21 @@ class _CrossReference:
                              f"{sorted(CROSS_REFERENCE_MATCHES)} (unknown keys: {sorted(unknown)})")
         self.starts_with = _lowered(rule.get("starts_with"))
         self.contains = _lowered(rule.get("contains"))
+        # Regexes whose first group is the name, for names that don't simply follow
+        # a phrase: "et tips fra [^:]+:(.+)" takes "Civilization" from "Et tips fra
+        # Roar: Civilization". Not lowercased like the phrases, since that would turn
+        # "\S" into "\s"; IGNORECASE handles case instead
+        self.patterns = []
+        patterns = rule.get("pattern")
+        for pattern in [patterns] if isinstance(patterns, str) else patterns or []:
+            try:
+                compiled = re.compile(pattern, re.IGNORECASE)
+            except re.error as e:
+                raise ValueError(f"Invalid pattern {pattern!r} in [[chapters.cross_references]]: {e}")
+            if compiled.groups < 1:
+                raise ValueError(f"Pattern {pattern!r} in [[chapters.cross_references]] needs a "
+                                 f"group around the episode name, e.g. 'tips fra [^:]+:(.+)'")
+            self.patterns.append(compiled)
         self.match = match
         self.unless_contains = _lowered(rule.get("unless_contains"))
 
@@ -102,6 +122,10 @@ class _CrossReference:
             return []
         names = [title[len(p):].strip() for p in self.starts_with if title.startswith(p)]
         names += [title.split(p, 1)[1].strip() for p in self.contains if p in title]
+        for pattern in self.patterns:
+            found = pattern.search(title)
+            if found and found.group(1):
+                names.append(found.group(1).strip())
         return names
 
 
@@ -237,13 +261,34 @@ class ChapterImageMatcher:
         for name, cover in covers.items():
             if len(title) > 3 and _starts_with_word(name, title) and len(name) > best_length:
                 best, best_length = cover, len(name)
-        return best
+        if best:
+            return best
+
+        # Reverse suffix, but only the name after a possessive: "Civilization" →
+        # "Sid Meier's Civilization". Episode names often end in a common word
+        # ("Heroes of Might & Magic", "Bonus: Retro Crew: Westwood", "Spillåret
+        # 1993"), so "Magic" or "Westwood" alone must not match. A colon before the
+        # possessive means a subtitle ("Monkey Island 2: LeChuck's Revenge"), not
+        # whose game it is, so "Revenge" doesn't match either.
+        if len(title) > 3:
+            for name, cover in covers.items():
+                owner = name[:-len(title)]
+                if name.endswith(title) and owner.endswith("'s ") and ':' not in owner:
+                    return cover
+        return None
 
     def _match_cross_reference(self, reference: _CrossReference, title: str):
         for name in reference.referenced_names(title):
             if reference.match == "exact":
                 if name in self.subject_covers:
                     return self.subject_covers[name]
+
+            elif reference.match == "subject":
+                # Same rules as a chapter title on its own (step 4): "Civilization" →
+                # "Sid Meier's Civilization", "Doom II" → "Doom"
+                image = self._match_subject(name)
+                if image:
+                    return image
 
             elif reference.match == "contains":
                 # "Mer Warcraft II" → contains "warcraft"

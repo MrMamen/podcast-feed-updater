@@ -146,9 +146,11 @@ Kapitler uten `img` får bilde i denne rekkefølgen. Første treff vinner, og `"
    `next_cover`, `podcast_logo` eller en fil i `images_dir`.
 3. En lenke til Steam, GOG eller Wikipedia gir spillets cover.
 4. Med `match_other_episodes`: tittelen matcher det en annen episode handler om
-   («Doom II» → Doom-episoden).
+   («Doom II» → Doom-episoden, «Civilization» → «Sid Meier's Civilization»).
 5. `[[chapters.cross_references]]`: en frase som etterfølges av navnet på en annen episode
-   («Ligner på Doom»). `match` er `exact`, `contains` eller `words`.
+   («Ligner på Doom»), eller et regex (`pattern`) der første gruppe er navnet
+   («Et tips fra Roar: Civilization»). `match` er `exact`, `contains`, `words` eller
+   `subject` (samme regler som i punkt 4).
 6. Med `match_other_episodes`: mange felles ord med en annen episode.
 
 Store og små bokstaver regnes likt. Se `podcasts/cdspill/podcast.toml` for eksempler.

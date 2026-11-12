@@ -176,7 +176,9 @@ contains = ["tech"]
 # Deretter: kapittellenker til Steam/GOG/Wikipedia gir spillets cover, og titler som
 # matcher det en annen episode handler om ("Doom II" → Doom-episoden) gir den episodens
 # cover. Til slutt disse frasene, der resten av tittelen er navnet på en annen episode.
-# match: "exact" (hele navnet), "contains" (inneholder navnet) eller "words" (felles ord).
+# match: "exact" (hele navnet), "contains" (inneholder navnet), "words" (felles ord) eller
+# "subject" (samme regler som en kapitteltittel alene: "Civilization" → "Sid Meier's Civilization").
+# pattern: regex der første gruppe er navnet, når navnet ikke kommer rett etter en frase.
 [[chapters.cross_references]]
 contains = ["i forhold til", "ligner på"]  # "Ligner på Doom"
 match = "exact"
@@ -189,6 +191,10 @@ match = "contains"
 starts_with = ["kommentarer fra "]  # "Kommentarer fra Freddi Fisk"
 match = "words"
 unless_contains = ["sosiale medier", "forrige", "sist", "facebook", "twitter", "bluesky"]
+
+[[chapters.cross_references]]
+pattern = '^et tips fra [^:]+:(.+)'  # "Et tips fra Roar: Civilization"
+match = "subject"
 
 [variants.youtube]
 feed = "cdspill-youtube.xml"
