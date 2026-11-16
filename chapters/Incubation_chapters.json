@@ -144,7 +144,7 @@
       "title": "UFO: Enemy Unknown",
       "url": "https://store.steampowered.com/app/200510/XCOM_Enemy_Unknown/",
       "toc": false,
-      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200510/library_600x900_2x.jpg"
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200510/library_600x900.jpg"
     },
     {
       "startTime": 3831.591,
@@ -171,7 +171,8 @@
     },
     {
       "startTime": 4124.497,
-      "title": "Neste episode"
+      "title": "Neste episode",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Epic_Pinballbkmke.png"
     }
   ]
 }

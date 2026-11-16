@@ -7,9 +7,9 @@
     <atom:link href="https://mrmamen.github.io/podcast-feed-updater/cdspill-enriched.xml" rel="self" type="application/rss+xml"/>
     <link>https://spillhistorie.no/tag/cd-spill/</link>
     <description>En retrospillpodcast med utelukkende fokus på gamle PC-spill. Vi prater om både legendariske DOS-spill fra 80-tallet, og obskure Windows-spill fra 90-tallet. Våre Amiga-venner sier det er mange godbiter fra deres sfære også. Vi håper dere koser dere med nostalgien og lærer litt underveis.</description>
-    <pubDate>Mon, 02 Nov 2026 07:20:00 +0100</pubDate>
+    <pubDate>Mon, 16 Nov 2026 10:25:00 +0100</pubDate>
     <generator>podcast-feed-updater v1.0 (enriched from Podbean)</generator>
-    <lastBuildDate>Thu, 05 Nov 2026 22:50:21 +0100</lastBuildDate><language>no</language>
+    <lastBuildDate>Mon, 16 Nov 2026 10:53:37 +0100</lastBuildDate><language>no</language>
     <spotify:countryOfOrigin>no</spotify:countryOfOrigin>
     <copyright>Copyright 2026 All Rights Reserved</copyright>
     <category>Leisure:Video Games</category>
@@ -35,9 +35,33 @@
         <height>144</height>
     </image>
     <item>
+        <title>Epic Pinball med Roar Granevang</title>
+        <itunes:title>Epic Pinball med Roar Granevang</itunes:title>
+        <link>https://spillhistorie.no/2026/11/16/epic-pinball-med-roar-granevang/</link>        <pubDate>Mon, 16 Nov 2026 12:25:00 +0100</pubDate>
+        <guid isPermaLink="false">cdspill.podbean.com/05f3d818-678b-3beb-aee4-f5508367677c</guid>
+                                    <description>&lt;p&gt;Epic Pinball var "nok et flipperspill" på starten av 90-tallet. Denne gangen var Epic MegaGames og Digital Extremes som sto for Epic Pinball med hele 13 ulike brett å prøve seg på. Vi har testet og vurdert alle. Heldigvis ikke alene, men med vår kjære Roar "Spruceman" Granevang.&lt;/p&gt;
+
+&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/2026/11/16/epic-pinball-med-roar-granevang/'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Diskuter episoden på &lt;a href='https://bsky.app/profile/did:plc:5aqf36gcpdex4ld7hpkuxgln/post/3n2gamuxexk2i'&gt;Bluesky&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Støtt oss gjerne på &lt;a href='https://www.patreon.com/cdSPILL'&gt;Patreon&lt;/a&gt;.&lt;br&gt;
+Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&gt;Bluesky&lt;/a&gt;, &lt;a href='https://x.com/cd_SPILL'&gt;X&lt;/a&gt;, &lt;a href='https://www.facebook.com/cdSPILL'&gt;Facebook&lt;/a&gt;, og &lt;a href='https://www.podchaser.com/cdSPILL'&gt;Podchaser&lt;/a&gt;.&lt;/p&gt;</description>
+                                                            <enclosure url="https://op3.dev/e/mcdn.podbean.com/mf/web/wgwqfx8m8kkdx78h/EpicPinball.mp3" length="108872535" type="audio/mpeg"/>
+        <itunes:author>C:\SPILL＞</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>4583</itunes:duration>
+        <itunes:season>14</itunes:season>
+        <itunes:episode>139</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Epic_Pinballbkmke.png"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/d4zpv77pmjusdx3g/EpicPinball.vtt?v=6af6e9c7-1b0ca" type="text/vtt" language="no"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/EpicPinball_chapters.json?v=98eae812" type="application/json"/>
+        <podcast:season name="Høst 2026">14</podcast:season>
+        <podcast:episode display="4 (#139)">139</podcast:episode>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/roar-granevang-107tehTONy" img="https://creator-images.podchaser.com/f612968bfc92c75a5cf078e5c1f623c1.jpeg">Roar Granevang</podcast:person><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3n2gamuxexk2i" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
+    <item>
         <title>Incubation: Time is Running Out med André Nordstrand</title>
         <itunes:title>Incubation: Time is Running Out med André Nordstrand</itunes:title>
-        <link>https://spillhistorie.no/2026/11/02/bekjemp-virus-infiserte-romvesener-i-incubation/</link>        <pubDate>Mon, 02 Nov 2026 09:20:00 +0100</pubDate>
+        <link>https://spillhistorie.no/2026/11/02/bekjemp-virus-infiserte-romvesener-i-incubation/</link>        <pubDate>Mon, 02 Nov 2026 07:20:00 +0100</pubDate>
         <guid isPermaLink="false">cdspill.podbean.com/dc7c6b26-974d-39b9-933e-c4a15004caa9</guid>
                                     <description>&lt;p&gt;Incubation også kjent som det fjerde spillet i Battle Isle-serien er noe vi ikke har prøvd før nå. Men et turbasert skytespill i X-COM-stil kan jo ikke slå feil? André Nordstrand aka Takras kommer oss heldigvis til unnsetning.&lt;/p&gt;
 
@@ -54,7 +78,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:episode>138</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
         <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/incubation-time-is-running-out.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/xh3r4mwjrf6t7xu4/Incubation.vtt?v=6ae62fe9-190bb" type="text/vtt" language="no"/>
-        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/Incubation_chapters.json?v=caea8fb6" type="application/json"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/Incubation_chapters.json?v=c2df11be" type="application/json"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="3 (#138)">138</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/andre-nordstrand-108CiDuyRg" img="https://creator-images.podchaser.com/567f23a4da22ee25af8332827eca7dbb.jpeg">André Nordstrand</podcast:person><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3mzcyviznpk2b" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
@@ -77,7 +101,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>14</itunes:season>
         <itunes:episode>137</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/caesar-iii.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/umbtfksjqtb4kq4q/CaesarIII.vtt?v=6acd53e0-263f4" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/caesar-iii.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/umbtfksjqtb4kq4q/CaesarIII.vtt?v=6af69028-263f4" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/CaesarIII_chapters.json?v=160153b5" type="application/json"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="2 (#137)">137</podcast:episode>
@@ -101,7 +125,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>14</itunes:season>
         <itunes:episode>136</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/StarTrekUnity-scaled.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/nvezmnpuf2dtjzg9/Unity.vtt?v=6ab43b3e-1a971" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/StarTrekUnity-scaled.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/nvezmnpuf2dtjzg9/Unity.vtt?v=6af45d8c-1a971" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/Unity_chapters.json?v=095993e2" type="application/json"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="1 (#136)">136</podcast:episode>
@@ -246,7 +270,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>13</itunes:season>
         <itunes:episode>131</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/close_combat_gjc49p.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/326atztcedngfrss/CloseCombat.vtt?v=69fdb3ab-1fef3" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/close_combat_gjc49p.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/326atztcedngfrss/CloseCombat.vtt?v=6aee6c96-1fef3" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/CloseCombat_chapters.json?v=b55a962e" type="application/json"/>
         <podcast:season name="Vår 2026">13</podcast:season>
         <podcast:episode display="9 (#131)">131</podcast:episode>
@@ -334,7 +358,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:duration>4194</itunes:duration>
         <itunes:season>13</itunes:season>
                 <itunes:episodeType>bonus</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/p_skeapnm4.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/wyps9img3vb52uz5/p_ske20268aj02.vtt?v=69e22a74-124bc" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/p_skeapnm4.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/wyps9img3vb52uz5/p_ske20268aj02.vtt?v=6aeee577-124bc" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/p_ske2026br48c_chapters.json?v=dde6f417" type="application/json"/>
         <podcast:season name="Vår 2026">13</podcast:season>
         <podcast:person role="guest host" href="https://www.podchaser.com/creators/aleks-gisvold-107tZxOga3" img="https://mrmamen.github.io/podcast-feed-updater/guests/cdspill/aleksikon.jpg">Aleks Gisvold</podcast:person>
@@ -418,13 +442,13 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
     <item>
         <title>The Dig med Martin Gjesdal og Kent William Innholt</title>
         <itunes:title>The Dig med Martin Gjesdal og Kent William Innholt</itunes:title>
-        <link>https://spillhistorie.no/?p=69038</link>        <pubDate>Mon, 02 Feb 2026 07:09:14 +0100</pubDate>
+        <link>https://spillhistorie.no/2026/02/02/er-the-dig-et-bra-spill-eller-ikke/</link>        <pubDate>Mon, 02 Feb 2026 07:09:14 +0100</pubDate>
         <guid isPermaLink="false">cdspill.podbean.com/8b474c99-601a-3c7e-a37b-2571b3aca2fc</guid>
                                     <description>&lt;p&gt;Kjenner du til LucasArts' The Dig? En astroide truer jorden, og et team av både astronauter, arkeologer og politikere(!) tar en tur for å fikse biffen. Men hva finner de egentlig på innsiden av astroiden? Vi har tatt en titt på spillet som kanskje er litt glemt i mylderet av andre eventyrspill. Med på laget har vi ekspert Martin Gjesdal og Kent William Innholt.&lt;/p&gt;
 &lt;p&gt;Se &lt;a href='https://preview.mojodb.com/concept-art/the-dig'&gt;massevis av concept art&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;
 
-&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/?p=69038'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/2026/02/02/er-the-dig-et-bra-spill-eller-ikke/'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Diskuter episoden på &lt;a href='https://bsky.app/profile/did:plc:5aqf36gcpdex4ld7hpkuxgln/post/3mduiln45h22c'&gt;Bluesky&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Støtt oss gjerne på &lt;a href='https://www.patreon.com/cdSPILL'&gt;Patreon&lt;/a&gt;.&lt;br&gt;
 Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&gt;Bluesky&lt;/a&gt;, &lt;a href='https://x.com/cd_SPILL'&gt;X&lt;/a&gt;, &lt;a href='https://www.facebook.com/cdSPILL'&gt;Facebook&lt;/a&gt;, og &lt;a href='https://www.podchaser.com/cdSPILL'&gt;Podchaser&lt;/a&gt;.&lt;/p&gt;</description>
@@ -498,7 +522,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>12</itunes:season>
         <itunes:episode>124</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1985.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/wuw64fvqeaj7sxj7/1985.vtt?v=6adfcb61-1da74" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1985.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/wuw64fvqeaj7sxj7/1985.vtt?v=6af4010f-1da74" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1985_chapters.json?v=13e4cabd" type="application/json"/>
         <podcast:season name="Høst 2025">12</podcast:season>
         <podcast:episode display="6 (#124)">124</podcast:episode>
@@ -557,7 +581,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>12</itunes:season>
         <itunes:episode>122</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Rainbox6.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/5ivuz39g5we9egh8/RainbowSix.vtt?v=69e4adf6-1cc58" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Rainbox6.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/5ivuz39g5we9egh8/RainbowSix.vtt?v=6af63482-1cc58" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/RainbowSix_chapters.json?v=56cc44f1" type="application/json"/>
         <podcast:season name="Høst 2025">12</podcast:season>
         <podcast:episode display="4 (#122)">122</podcast:episode>
@@ -613,13 +637,13 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
     <item>
         <title>Gabriel Knight: Sins of the Fathers med Jostein Hakestad og Kent William Innholt</title>
         <itunes:title>Gabriel Knight: Sins of the Fathers med Jostein Hakestad og Kent William Innholt</itunes:title>
-        <link>https://spillhistorie.no/?p=66189</link>        <pubDate>Mon, 29 Sep 2025 10:08:37 +0200</pubDate>
+        <link>https://spillhistorie.no/2025/09/29/gabriel-knight-med-cd-spill/</link>        <pubDate>Mon, 29 Sep 2025 10:08:37 +0200</pubDate>
         <guid isPermaLink="false">cdspill.podbean.com/c8731dc9-f59f-3160-9128-1c90b37c1fda</guid>
                                     <description>&lt;p&gt;Vi er endelig tilbake fra en lang sommerferie, og vi starter med en klassiker! Gabriel Knight: Sins of the Fathers blir ofte omtalt som Sierras beste spill. Har det holdt tidens tann? Vi har fått hjelp av Jostein Hakestad og Kent William Innholt til å finne svaret.
 
 Kent William har tidligere &lt;a href='https://www.gamer.no/artikler/kampen-mot-det-onde/140939'&gt;skrevet et tilbakeblikk om spillet&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/?p=66189'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/2025/09/29/gabriel-knight-med-cd-spill/'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Diskuter episoden på &lt;a href='https://bsky.app/profile/did:plc:5aqf36gcpdex4ld7hpkuxgln/post/3lzxl3y4vms24'&gt;Bluesky&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Støtt oss gjerne på &lt;a href='https://www.patreon.com/cdSPILL'&gt;Patreon&lt;/a&gt;.&lt;br&gt;
 Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&gt;Bluesky&lt;/a&gt;, &lt;a href='https://x.com/cd_SPILL'&gt;X&lt;/a&gt;, &lt;a href='https://www.facebook.com/cdSPILL'&gt;Facebook&lt;/a&gt;, og &lt;a href='https://www.podchaser.com/cdSPILL'&gt;Podchaser&lt;/a&gt;.&lt;/p&gt;</description>
@@ -657,7 +681,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>11</itunes:season>
         <itunes:episode>118</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Duke3D.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/udx6zz6dcn2gp8v9/DukeNukem3D.vtt?v=6acd61fe-21ef1" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Duke3D.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/udx6zz6dcn2gp8v9/DukeNukem3D.vtt?v=6af60fa3-21ef1" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/duke_nukem_3d78xh2_chapters.json?v=4445a3df" type="application/json"/>
         <podcast:season name="Vår 2025">11</podcast:season>
         <podcast:episode display="13 (#118)">118</podcast:episode>
@@ -666,12 +690,12 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
     <item>
         <title>Ignition</title>
         <itunes:title>Ignition</itunes:title>
-        <link>https://spillhistorie.no/?p=64574</link>        <pubDate>Mon, 23 Jun 2025 08:56:55 +0200</pubDate>
+        <link>https://spillhistorie.no/2025/06/23/kjor-som-en-galning-i-ignition/</link>        <pubDate>Mon, 23 Jun 2025 08:56:55 +0200</pubDate>
         <guid isPermaLink="false">cdspill.podbean.com/0b38240c-e723-346e-a067-905f8e6e8d98</guid>
                                     <description>&lt;p&gt;Husker du dette helsprøe bilspillet med 3DFX-støtte? Uansett kan du høre MrMamen og Sigve mimre og vi har spilt det for å finne ut om det har holdt seg.
 Sjekk ut &lt;a href='https://oldmangames.no'&gt;hjemmesiden til Old Man Games&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/?p=64574'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/2025/06/23/kjor-som-en-galning-i-ignition/'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Diskuter episoden på &lt;a href='https://bsky.app/profile/did:plc:5aqf36gcpdex4ld7hpkuxgln/post/3lsbctmclqk23'&gt;Bluesky&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Støtt oss gjerne på &lt;a href='https://www.patreon.com/cdSPILL'&gt;Patreon&lt;/a&gt;.&lt;br&gt;
 Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&gt;Bluesky&lt;/a&gt;, &lt;a href='https://x.com/cd_SPILL'&gt;X&lt;/a&gt;, &lt;a href='https://www.facebook.com/cdSPILL'&gt;Facebook&lt;/a&gt;, og &lt;a href='https://www.podchaser.com/cdSPILL'&gt;Podchaser&lt;/a&gt;.&lt;/p&gt;</description>
@@ -683,7 +707,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>11</itunes:season>
         <itunes:episode>117</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Ignition_6rgrt8.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/rnjm46bf24uak8vw/Ignition.vtt?v=6acd5286-123b7" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Ignition_6rgrt8.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/rnjm46bf24uak8vw/Ignition.vtt?v=6af3dc62-123b7" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/Ignition_chapters.json?v=95cca0e0" type="application/json"/>
         <podcast:season name="Vår 2025">11</podcast:season>
         <podcast:episode display="12 (#117)">117</podcast:episode><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3lsbctmclqk23" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
@@ -811,11 +835,11 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
     <item>
         <title>Tomb Raider med Anders Ekroll</title>
         <itunes:title>Tomb Raider med Anders Ekroll</itunes:title>
-        <link>https://spillhistorie.no/?p=63024</link>        <pubDate>Mon, 31 Mar 2025 10:54:47 +0200</pubDate>
+        <link>https://spillhistorie.no/2025/03/31/ruinene-venter-i-ikoniske-tomb-raider/</link>        <pubDate>Mon, 31 Mar 2025 10:54:47 +0200</pubDate>
         <guid isPermaLink="false">cdspill.podbean.com/bb08a424-afe9-3948-b0d1-b17bdb7a4090</guid>
                                     <description>&lt;p&gt;Ikoniske Lara Croft started med Tomb Raider. Det var faktisk ikke gitt at hovedpersonen engang skulle være en kvinne. Vi har fått med oss Anders Ekroll for å mimre om dette revolusjonerende action-platform-eventyr-spillet. &lt;/p&gt;
 
-&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/?p=63024'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/2025/03/31/ruinene-venter-i-ikoniske-tomb-raider/'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Diskuter episoden på &lt;a href='https://bsky.app/profile/did:plc:5aqf36gcpdex4ld7hpkuxgln/post/3llnzi4hups2r'&gt;Bluesky&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Støtt oss gjerne på &lt;a href='https://www.patreon.com/cdSPILL'&gt;Patreon&lt;/a&gt;.&lt;br&gt;
 Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&gt;Bluesky&lt;/a&gt;, &lt;a href='https://x.com/cd_SPILL'&gt;X&lt;/a&gt;, &lt;a href='https://www.facebook.com/cdSPILL'&gt;Facebook&lt;/a&gt;, og &lt;a href='https://www.podchaser.com/cdSPILL'&gt;Podchaser&lt;/a&gt;.&lt;/p&gt;</description>
@@ -879,7 +903,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>11</itunes:season>
         <itunes:episode>110</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/zaxxon_wbtkha.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/gt8kxduiamyyct9u/Zaxxon.vtt?v=6acff7de-1e843" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/zaxxon_wbtkha.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/gt8kxduiamyyct9u/Zaxxon.vtt?v=6af506e5-1e843" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/zaxxon_chapters.json?v=f1f5647f" type="application/json"/>
         <podcast:season name="Vår 2025">11</podcast:season>
         <podcast:episode display="5 (#110)">110</podcast:episode>
@@ -888,7 +912,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
     <item>
         <title>Beneath a Steel Sky med Jåddi</title>
         <itunes:title>Beneath a Steel Sky med Jåddi</itunes:title>
-        <link>https://spillhistorie.no/?p=61851</link>        <pubDate>Mon, 17 Feb 2025 08:44:13 +0100</pubDate>
+        <link>https://spillhistorie.no/2025/02/17/beneath-a-steel-sky/</link>        <pubDate>Mon, 17 Feb 2025 08:44:13 +0100</pubDate>
         <guid isPermaLink="false">cdspill.podbean.com/5c32b4cc-3977-381c-9542-eb75bba6665a</guid>
                                     <description>&lt;p&gt;Revolution Software utga et legendarisk dystopisk sci-fi pek-og-klikk-spill i 1994. Hvorfor blir Robert Foster kidnappet fra "the gap" og inn til storbyen Union City? Hvem er den mystiske Overmann, og hva er forholdet til datasystemet Linc? Bli med oss til Beneath a Steel Sky og få svarene du trenger.
 
@@ -896,7 +920,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
 &lt;p&gt;Se intervjuet med &lt;a href='https://www.youtube.com/watch?v=BqjS-sx_f7w&amp;amp;ab_channel=RevolutionSoftware'&gt;Charles Cecil og Dave Gibbons på Youtube&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Se kortfilmen &lt;a href='https://www.youtube.com/watch?v=Gl2hTmgG18k'&gt;Solstice 5: Forgotten archives&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/?p=61851'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/2025/02/17/beneath-a-steel-sky/'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Diskuter episoden på &lt;a href='https://bsky.app/profile/did:plc:5aqf36gcpdex4ld7hpkuxgln/post/3lieltqm2g22s'&gt;Bluesky&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Støtt oss gjerne på &lt;a href='https://www.patreon.com/cdSPILL'&gt;Patreon&lt;/a&gt;.&lt;br&gt;
 Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&gt;Bluesky&lt;/a&gt;, &lt;a href='https://x.com/cd_SPILL'&gt;X&lt;/a&gt;, &lt;a href='https://www.facebook.com/cdSPILL'&gt;Facebook&lt;/a&gt;, og &lt;a href='https://www.podchaser.com/cdSPILL'&gt;Podchaser&lt;/a&gt;.&lt;/p&gt;</description>
@@ -966,12 +990,12 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
     <item>
         <title>Spillåret 1994</title>
         <itunes:title>Spillåret 1994</itunes:title>
-        <link>https://spillhistorie.no/?p=60009</link>        <pubDate>Mon, 09 Dec 2024 10:22:40 +0100</pubDate>
+        <link>https://spillhistorie.no/2024/12/09/slik-var-pc-spillaret-1994/</link>        <pubDate>Mon, 09 Dec 2024 10:22:40 +0100</pubDate>
         <guid isPermaLink="false">cdspill.podbean.com/053d7b0f-64f8-3a89-88cf-5ec2a8e6f95c</guid>
                                     <description>&lt;p&gt;Årets siste episode er her dessverre, men frykt ikke. Det blir over to timer med mimring av alle de gode spillene som kom i 1994. I tillegg har vi krydret sendingen med innkommende bidrag. Og 1994 var jo faktisk et ganske godt spillår!&lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;
 
-&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/?p=60009'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/2024/12/09/slik-var-pc-spillaret-1994/'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Diskuter episoden på &lt;a href='https://bsky.app/profile/did:plc:5aqf36gcpdex4ld7hpkuxgln/post/3lcuhzbrv2c25'&gt;Bluesky&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Støtt oss gjerne på &lt;a href='https://www.patreon.com/cdSPILL'&gt;Patreon&lt;/a&gt;.&lt;br&gt;
 Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&gt;Bluesky&lt;/a&gt;, &lt;a href='https://x.com/cd_SPILL'&gt;X&lt;/a&gt;, &lt;a href='https://www.facebook.com/cdSPILL'&gt;Facebook&lt;/a&gt;, og &lt;a href='https://www.podchaser.com/cdSPILL'&gt;Podchaser&lt;/a&gt;.&lt;/p&gt;</description>
@@ -1053,11 +1077,11 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
     <item>
         <title>James Pond 2: Codename: RoboCod med Terje Høiback</title>
         <itunes:title>James Pond 2: Codename: RoboCod med Terje Høiback</itunes:title>
-        <link>https://spillhistorie.no/?p=59082</link>        <pubDate>Mon, 28 Oct 2024 07:12:00 +0100</pubDate>
+        <link>https://spillhistorie.no/2024/10/28/redd-julen-i-james-pond-2-codename-robocod/</link>        <pubDate>Mon, 28 Oct 2024 07:12:00 +0100</pubDate>
         <guid isPermaLink="false">cdspill.podbean.com/62cb1757-b59d-3a0b-aefb-deda8827f854</guid>
                                     <description>&lt;p&gt;James Pond 2: Codename: RoboCod har blitt utgitt til en hel haug med plattformer. Men hva er unike med dette plattformspillet? For å finne svaret har vi huket inn Amiga-mannen Terje Høiback, kjent fra blant annet Spillegal.&lt;/p&gt;
 
-&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/?p=59082'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/2024/10/28/redd-julen-i-james-pond-2-codename-robocod/'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Diskuter episoden på &lt;a href='https://bsky.app/profile/did:plc:5aqf36gcpdex4ld7hpkuxgln/post/3l7kxqzbd4k2g'&gt;Bluesky&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Støtt oss gjerne på &lt;a href='https://www.patreon.com/cdSPILL'&gt;Patreon&lt;/a&gt;.&lt;br&gt;
 Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&gt;Bluesky&lt;/a&gt;, &lt;a href='https://x.com/cd_SPILL'&gt;X&lt;/a&gt;, &lt;a href='https://www.facebook.com/cdSPILL'&gt;Facebook&lt;/a&gt;, og &lt;a href='https://www.podchaser.com/cdSPILL'&gt;Podchaser&lt;/a&gt;.&lt;/p&gt;</description>
@@ -1492,7 +1516,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:episode>87</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
         <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/spill_ret_19938u0f7.png"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/3p7n8ndkge7tkdt7/1993.vtt?v=6aba7629-267c1" type="text/vtt" language="no"/>
-        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1993_chapters.json?v=7fd0c190" type="application/json"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1993_chapters.json?v=628f1a29" type="application/json"/>
         <podcast:season name="Høst 2023">8</podcast:season>
         <podcast:episode display="9 (#87)">87</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/adrian-haugen-107tZxOga4">Adrian Haugen</podcast:person>
@@ -2063,7 +2087,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:episode>67</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
         <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSpill_spill_ret1992_cuvp68.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/wzdqhchh8mpvqjp2/1992.vtt?v=69e61505-1c528" type="text/vtt" language="no"/>
-        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1992_chapters.json?v=807c38e1" type="application/json"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1992_chapters.json?v=0ff6ee8b" type="application/json"/>
         <podcast:season name="Høst 2022">6</podcast:season>
         <podcast:episode display="10 (#67)">67</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/adrian-haugen-107tZxOga4">Adrian Haugen</podcast:person>
@@ -3426,7 +3450,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>1</itunes:season>
         <itunes:episode>9</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/drago.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/8gqbmfsuckrg5i9j/Drago.vtt?v=69e20916-b4d2" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/drago.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/8gqbmfsuckrg5i9j/Drago.vtt?v=6af63eee-b4d2" type="text/vtt" language="no"/>
         <podcast:season name="Vår 2020">1</podcast:season>
         <podcast:episode display="9 (#9)">9</podcast:episode></item>
     <item>
