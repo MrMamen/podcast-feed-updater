@@ -6,7 +6,7 @@ import os
 import re
 import shutil
 from typing import Dict, List, Optional, Self
-from urllib.parse import unquote, urlparse
+from urllib.parse import parse_qs, unquote, urlparse
 
 import requests
 from lxml import etree
@@ -23,6 +23,21 @@ from src.enrichment.chapter_images import (
     ChapterImageMatcher,
     normalize_title,
 )
+
+
+# Width of a Wikipedia lead image. Wikimedia serves fixed thumbnail widths (960, 1280,
+# 1920 …) and rounds requests up.
+WIKIPEDIA_IMAGE_SIZE = 1280
+
+
+def apple_episode_id(url: Optional[str]) -> Optional[str]:
+    """The episode ID (the "i" parameter) of an Apple Podcasts episode link, or None."""
+    if not url:
+        return None
+    parsed = urlparse(url)
+    if parsed.netloc.lower() != "podcasts.apple.com":
+        return None
+    return parse_qs(parsed.query).get('i', [None])[0]
 
 
 class ChaptersMixin(BaseFeed):
@@ -68,9 +83,12 @@ class ChaptersMixin(BaseFeed):
         return urls
 
     @staticmethod
-    def _fetch_link_cover(url: str) -> Optional[str]:
+    def _fetch_link_cover(url: str, own_podcast_id: Optional[int] = None) -> Optional[str]:
         """
-        Find a game cover for a chapter link to Steam, GOG or Wikipedia.
+        Find a game cover for a chapter link to Steam, GOG or Wikipedia, or a
+        podcast's artwork for a link to another podcast in Apple Podcasts (a
+        guest's show). Links to own_podcast_id's episodes are left to
+        ``ChapterImageMatcher``'s episode_link_cover.
 
         Returns the image URL at the source (hotlinked, not downloaded), or None
         for other sites or when the lookup fails.
@@ -105,18 +123,29 @@ class ChaptersMixin(BaseFeed):
                 return game.get('_links', {}).get('boxArtImage', {}).get('href')
 
             # Wikipedia: the article's lead image. Box art is non-free, so allow any license.
+            # A thumbnail, not the original: an SVG logo comes back as PNG and a 3600 px
+            # scan smaller. Smaller originals come back as they are.
             if host.endswith("wikipedia.org") and parsed.path.startswith("/wiki/"):
                 response = requests.get(
                     f"https://{host}/w/api.php",
                     params={"action": "query", "titles": unquote(parsed.path[len("/wiki/"):]),
-                            "prop": "pageimages", "piprop": "original", "pilicense": "any",
-                            "redirects": 1, "format": "json"},
+                            "prop": "pageimages", "piprop": "thumbnail", "pithumbsize": WIKIPEDIA_IMAGE_SIZE,
+                            "pilicense": "any", "redirects": 1, "format": "json"},
                     headers=headers, timeout=15,
                 )
                 pages = response.json().get('query', {}).get('pages', {})
-                source = next(iter(pages.values()), {}).get('original', {}).get('source')
+                source = next(iter(pages.values()), {}).get('thumbnail', {}).get('source')
                 # Drop Wikimedia's utm tracking parameters
                 return source.split('?')[0] if source else None
+
+            # Apple Podcasts: another podcast's artwork, from the iTunes lookup API
+            if host == "podcasts.apple.com":
+                match = re.search(r"/id(\d+)", parsed.path)
+                if not match or match.group(1) == str(own_podcast_id):
+                    return None
+                results = requests.get("https://itunes.apple.com/lookup",
+                                       params={"id": match.group(1)}, timeout=15).json().get('results')
+                return results[0].get('artworkUrl600') if results else None
         except Exception as e:
             print(f"  ⚠️  Could not fetch cover for chapter link {url}: {e}")
 
@@ -204,8 +233,15 @@ class ChaptersMixin(BaseFeed):
 
         def link_cover(url):
             if url not in link_covers:
-                link_covers[url] = self._fetch_link_cover(url)
+                link_covers[url] = self._fetch_link_cover(url, apple_podcast_id)
             return link_covers[url]
+
+        # Apple Podcasts episode ID -> that episode's cover, for chapters linking to one
+        episode_link_covers = {}
+        for item, cover in zip(items, episode_covers):
+            episode_id = apple_episode_id(apple_urls.get(item.findtext('guid')))
+            if episode_id and cover:
+                episode_link_covers[episode_id] = cover
 
         matcher = ChapterImageMatcher(
             subject_covers,
@@ -213,6 +249,7 @@ class ChaptersMixin(BaseFeed):
             cross_references=cross_references,
             images_base_url=f"{base_url}/images" if images_dir else None,
             link_cover=link_cover,
+            episode_link_cover=lambda url: episode_link_covers.get(apple_episode_id(url)),
             match_other_episodes=match_other_episodes,
         )
 

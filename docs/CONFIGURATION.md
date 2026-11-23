@@ -141,17 +141,20 @@ En tom `[chapters]` slår på kapitlene med standardverdiene.
 Kapitler uten `img` får bilde i denne rekkefølgen. Første treff vinner, og `"img": null` slår det av.
 
 1. Første kapittel får episodens cover.
-2. `[[chapters.image_rules]]`: tittelen starter med (`starts_with`), inneholder (`contains`)
+2. En lenke til en av podkastens egne episoder i Apple Podcasts gir den episodens cover
+   (krever `apple_podcast_id`).
+3. `[[chapters.image_rules]]`: tittelen starter med (`starts_with`), inneholder (`contains`)
    eller er lik (`equals`) en tekst. `image` er `episode_cover`, `previous_cover`,
    `next_cover`, `podcast_logo` eller en fil i `images_dir`.
-3. En lenke til Steam, GOG eller Wikipedia gir spillets cover.
-4. Med `match_other_episodes`: tittelen matcher det en annen episode handler om
+4. En lenke til Steam, GOG eller Wikipedia gir spillets cover, og en lenke til en annen
+   podkast i Apple Podcasts den podkastens bilde.
+5. Med `match_other_episodes`: tittelen matcher det en annen episode handler om
    («Doom II» → Doom-episoden, «Civilization» → «Sid Meier's Civilization»).
-5. `[[chapters.cross_references]]`: en frase som etterfølges av navnet på en annen episode
+6. `[[chapters.cross_references]]`: en frase som etterfølges av navnet på en annen episode
    («Ligner på Doom»), eller et regex (`pattern`) der første gruppe er navnet
    («Et tips fra Roar: Civilization»). `match` er `exact`, `contains`, `words` eller
-   `subject` (samme regler som i punkt 4).
-6. Med `match_other_episodes`: mange felles ord med en annen episode.
+   `subject` (samme regler som i punkt 5).
+7. Med `match_other_episodes`: mange felles ord med en annen episode.
 
 Store og små bokstaver regnes likt. Se `podcasts/cdspill/podcast.toml` for eksempler.
 

@@ -141,7 +141,9 @@ apple_links = true
 match_other_episodes = true
 
 # Bilder til kapitler uten "img" (sett "img": null i kapittelfila for å slå av).
-# Første kapittel får alltid episodens cover. Så prøves reglene under i rekkefølge;
+# Første kapittel får alltid episodens cover, og et kapittel som lenker til en egen episode
+# i Apple Podcasts den episodens cover (ikke logoen fra "cd spill"-regelen under).
+# Så prøves reglene under i rekkefølge;
 # første regel som treffer tittelen og har et bilde vinner (store/små bokstaver likt).
 # image: "episode_cover", "previous_cover", "next_cover", "podcast_logo" eller en fil i images_dir.
 [[chapters.image_rules]]
@@ -173,7 +175,8 @@ contains = ["musikk"]
 image = "tech.jpg"
 contains = ["tech"]
 
-# Deretter: kapittellenker til Steam/GOG/Wikipedia gir spillets cover, og titler som
+# Deretter: kapittellenker til Steam/GOG/Wikipedia gir spillets cover (til en annen podkast
+# i Apple Podcasts: podkastens bilde), og titler som
 # matcher det en annen episode handler om ("Doom II" → Doom-episoden) gir den episodens
 # cover. Til slutt disse frasene, der resten av tittelen er navnet på en annen episode.
 # match: "exact" (hele navnet), "contains" (inneholder navnet), "words" (felles ord) eller

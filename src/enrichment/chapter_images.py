@@ -4,21 +4,24 @@ Pick an image for chapters that don't have one.
 The order, first match wins:
 
 1. The first chapter (startTime 0) gets the episode's cover.
-2. ``image_rules`` from [chapters] in podcast.toml: keywords in the chapter
+2. A chapter linking to one of the podcast's own episodes in Apple Podcasts
+   gets that episode's cover ("Beste episode i 2026" → The Dig).
+3. ``image_rules`` from [chapters] in podcast.toml: keywords in the chapter
    title → an image (the episode's or a neighbour's cover, the podcast logo or
    a file from the chapter images directory).
-3. A chapter linking to Steam, GOG or Wikipedia gets the game's cover.
-4. The chapter title matches what another episode is about ("Doom II" →
+4. A chapter linking to Steam, GOG or Wikipedia gets the game's cover, and one
+   linking to another podcast in Apple Podcasts that podcast's artwork.
+5. The chapter title matches what another episode is about ("Doom II" →
    the Doom episode): exact, as suffix, as prefix, the episode's name as
    prefix of the title ("Backpacker" → "Backpacker 2"), or the title as the
    episode's name after a possessive ("Civilization" → "Sid Meier's
    Civilization").
-5. ``cross_references`` from podcast.toml: phrases followed by another
+6. ``cross_references`` from podcast.toml: phrases followed by another
    episode's name ("Ligner på Doom"), or patterns capturing it ("Et tips fra
    Roar: Civilization").
-6. Fuzzy word overlap with another episode's subject.
+7. Fuzzy word overlap with another episode's subject.
 
-Steps 4 and 6 suit podcasts where each episode is about one thing (a game),
+Steps 5 and 7 suit podcasts where each episode is about one thing (a game),
 and are only on with ``match_other_episodes``.
 
 Titles are compared case-insensitively, with curly apostrophes made straight.
@@ -140,9 +143,12 @@ class ChapterImageMatcher:
         cross_references: ``[[chapters.cross_references]]`` from podcast.toml
         images_base_url: Public URL of the chapter images directory, for rules
             whose image is a file name
-        link_cover: Cover URL for a chapter link (Steam/GOG/Wikipedia), or None
+        link_cover: Cover URL for a chapter link (Steam/GOG/Wikipedia, another
+            podcast in Apple Podcasts), or None
+        episode_link_cover: Cover of the podcast's own episode a chapter link
+            points to in Apple Podcasts, or None
         match_other_episodes: Match chapter titles against other episodes'
-            subjects (steps 4 and 6)
+            subjects (steps 5 and 7)
     """
 
     def __init__(
@@ -152,6 +158,7 @@ class ChapterImageMatcher:
         cross_references: Optional[List[Dict]] = None,
         images_base_url: Optional[str] = None,
         link_cover: Optional[Callable[[str], Optional[str]]] = None,
+        episode_link_cover: Optional[Callable[[str], Optional[str]]] = None,
         match_other_episodes: bool = False,
     ):
         self.subject_covers = subject_covers
@@ -160,6 +167,7 @@ class ChapterImageMatcher:
         self.cross_references = [_CrossReference(r) for r in cross_references or []]
         self.images_base_url = images_base_url
         self.link_cover = link_cover
+        self.episode_link_cover = episode_link_cover
 
     def _rule_image(self, image: str, covers: Dict[str, Optional[str]]) -> Optional[str]:
         if image in SPECIAL_IMAGES:
@@ -181,7 +189,15 @@ class ChapterImageMatcher:
         if chapter.get('startTime', 0) == 0 and covers.get(EPISODE_COVER):
             return covers[EPISODE_COVER]
 
-        # 2. Podcast-specific keyword rules; a rule whose image is missing
+        # 2. A link to one of the podcast's own episodes says which cover to show,
+        #    before keyword rules ("cd SPILLs beste episode" would get the logo)
+        url = chapter.get('url')
+        if url and self.episode_link_cover:
+            image = self.episode_link_cover(url)
+            if image:
+                return image
+
+        # 3. Podcast-specific keyword rules; a rule whose image is missing
         #    (e.g. no previous episode) lets the next rule try
         for rule in self.image_rules:
             if rule.matches(title):
@@ -189,22 +205,22 @@ class ChapterImageMatcher:
                 if image:
                     return image
 
-        # 3. Chapter links to Steam, GOG or Wikipedia: use the game's cover.
+        # 4. Chapter links to Steam, GOG or Wikipedia: use the game's cover (and
+        #    another podcast's artwork for a link to it in Apple Podcasts).
         #    Takes precedence over episode matching, so "Syndicate Wars" linked
         #    to GOG doesn't get the Syndicate episode cover.
-        url = chapter.get('url')
         if url and self.link_cover:
             image = self.link_cover(url)
             if image:
                 return image
 
-        # 4. The chapter title refers to another episode
+        # 5. The chapter title refers to another episode
         if self.match_other_episodes:
             image = self._match_subject(title)
             if image:
                 return image
 
-        # 5. Podcast-specific phrases introducing another episode's name
+        # 6. Podcast-specific phrases introducing another episode's name
         for reference in self.cross_references:
             image = self._match_cross_reference(reference, title)
             if image is _STOP:
@@ -212,7 +228,7 @@ class ChapterImageMatcher:
             if image:
                 return image
 
-        # 6. Last resort
+        # 7. Last resort
         return self._match_fuzzy(title) if self.match_other_episodes else None
 
     def _match_subject(self, title: str) -> Optional[str]:

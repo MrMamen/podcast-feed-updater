@@ -22,6 +22,8 @@ eller eksporter «Podcast Namespace JSON (without images)» fra
 
 - `toc: false`: med i MP3-en og JSON-en, men ikke i innholdslista (`psc:chapters`, YouTube).
 - `url`: lenke. Peker den til Steam, GOG eller Wikipedia, får kapittelet spillets cover.
+  En lenke til en cd SPILL-episode i Apple Podcasts gir episodens cover, og en lenke til
+  en annen podkast der (en gjests) podkastens bilde. Da trengs ingen `img`.
 - `img`: utelat det, så velges bilde automatisk etter reglene i [`../podcast.toml`](../podcast.toml).
   `"img": null` slår det av når den automatiske matchingen bommer.
 
