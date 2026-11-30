@@ -7,9 +7,9 @@
     <atom:link href="https://mrmamen.github.io/podcast-feed-updater/cdspill-youtube.xml" rel="self" type="application/rss+xml"/>
     <link>https://spillhistorie.no/tag/cd-spill/</link>
     <description>En retrospillpodcast med utelukkende fokus på gamle PC-spill. Vi prater om både legendariske DOS-spill fra 80-tallet, og obskure Windows-spill fra 90-tallet. Våre Amiga-venner sier det er mange godbiter fra deres sfære også. Vi håper dere koser dere med nostalgien og lærer litt underveis.</description>
-    <pubDate>Mon, 16 Nov 2026 10:25:00 +0100</pubDate>
+    <pubDate>Mon, 30 Nov 2026 09:16:00 +0100</pubDate>
     <generator>podcast-feed-updater v1.0 (YouTube variant)</generator>
-    <lastBuildDate>Mon, 16 Nov 2026 10:53:46 +0100</lastBuildDate><language>no</language>
+    <lastBuildDate>Mon, 30 Nov 2026 10:36:57 +0100</lastBuildDate><language>no</language>
     <spotify:countryOfOrigin>no</spotify:countryOfOrigin>
     <copyright>Copyright 2026 All Rights Reserved</copyright>
     <category>Leisure:Video Games</category>
@@ -35,9 +35,96 @@
         <height>144</height>
     </image>
     <item>
+        <title>Spillåret 1986 (#140)</title>
+        <itunes:title>Spillåret 1986 (#140)</itunes:title>
+        <link>https://spillhistorie.no/2026/11/30/spillaret-1986-med-cd-spill/</link>        <pubDate>Mon, 30 Nov 2026 11:16:00 +0100</pubDate>
+        <guid isPermaLink="false">cdspill.podbean.com/e3bab771-e5bc-35f5-8f87-0775b19ef872</guid>
+                                    <description>&lt;p&gt;Tradisjon tro går vi igjennom spillåret for 40 år siden, og da har vi kommet til 1986. Mange kjente stemmer vil dere også høre i løpet av episoden. Og hva er egentlig den beste episoden av cd SPILL i år?&lt;/p&gt;
+
+&lt;p&gt;Spillhistorie har skrevet &lt;a href='https://spillhistorie.no/2026/11/30/spillaret-1986-med-cd-spill/'&gt;en artikkel om episoden&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Støtt oss gjerne på &lt;a href='https://www.patreon.com/cdSPILL'&gt;Patreon&lt;/a&gt;.&lt;br&gt;
+Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&gt;Bluesky&lt;/a&gt;, &lt;a href='https://x.com/cd_SPILL'&gt;X&lt;/a&gt;, &lt;a href='https://www.facebook.com/cdSPILL'&gt;Facebook&lt;/a&gt;, og &lt;a href='https://www.podchaser.com/cdSPILL'&gt;Podchaser&lt;/a&gt;.&lt;/p&gt;
+
+0:00 Intro
+0:00 cd SPILL
+1:16 Spillåret 1986
+3:39 Hva skjedde i 1986?
+5:53 Hans Arne Jacobsen
+7:05 Bubble Bobble
+8:22 Backgammon
+9:31 Shanghai
+11:25 Neverfjord
+13:56 Ghosts 'N Goblins
+14:38 Defender of the Crown
+17:03 Winter Games
+18:26 Mats Lindh
+20:03 The Chessmaster 2000
+22:25 Brickwar
+23:15 Arkanoid
+24:34 Roar Granevang
+25:51 Space Quest: The Sarien Encounter
+27:49 Ghostbusters
+29:27 Might and Magic: Book One - The Secret of the Inner Sanctum
+30:46 Andreas Hedemann
+32:08 Mer Arkanoid
+33:21 James Bond 007: Goldfinger
+36:24 Mattis Folkestad
+37:35 Rad Warrior
+38:28 OutRun
+39:42 Audun Rodem
+41:16 Karateka
+42:57 The Black Cauldron
+45:32 David Skaufjord
+47:50 King's Quest III: To Heir Is Human
+49:49 Erlend Fiddan
+52:09 World Games
+53:27 Summer Games II
+54:45 Moonmist
+56:25 Kent William Innholt
+58:45 Leather Goddesses of Phobos!
+1:00:12 The Fellowship of the Ring
+1:02:16 Martin Gjesdal
+1:04:15 Mer Defender of the Crown
+1:05:18 Tetris
+1:07:36 Tetris-filmen
+1:08:46 Where in the U.S.A. Is Carmen Sandiego?
+1:09:55 Remi Jakobsen
+1:12:31 Mer King's Quest III
+1:13:23 Trinity
+1:14:36 Andre Nordstrand
+1:17:24 Starflight
+1:19:12 Terje Høiback
+1:21:57 Alter Ego
+1:23:13 Conflict in Vietnam
+1:24:59 Anders Ekroll
+1:26:20 Gunship
+1:27:41 Ninja
+1:28:58 Kommentarer fra sosiale medier
+1:38:08 Kommentarer fra Bluesky
+1:41:30 Sigve kårer GOTY 1986
+1:42:48 MrMamen kårer GOTY 1986
+1:43:37 Årets episoder
+1:46:19 Sigve kårer beste spill vi pratet om i 2026
+1:47:46 MrMamen kårer beste spill vi pratet om i 2026
+1:49:33 Mamen kårer cd SPILLs beste episode i 2026
+1:50:59 Sigve kårer cd SPILLs beste episode i 2026
+1:52:18 Hva gjør vi i episode 150?
+1:53:28 Neste episode</description>
+                                                            <enclosure url="https://op3.dev/e/mcdn.podbean.com/mf/web/72g4p3uzk63qcvec/1986.mp3" length="171343221" type="audio/mpeg"/>
+        <itunes:author>C:\SPILL＞</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>6891</itunes:duration>
+        <itunes:season>14</itunes:season>
+        <itunes:episode>140</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1986.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/2m72tpzsdm26uh2t/1986.vtt?v=6b0b5aba-27c21" type="text/vtt" language="no"/>
+        <podcast:season name="Høst 2026">14</podcast:season>
+        <podcast:episode display="5 (#140)">140</podcast:episode></item>
+    <item>
         <title>Epic Pinball med Roar Granevang (#139)</title>
         <itunes:title>Epic Pinball med Roar Granevang (#139)</itunes:title>
-        <link>https://spillhistorie.no/2026/11/16/epic-pinball-med-roar-granevang/</link>        <pubDate>Mon, 16 Nov 2026 12:25:00 +0100</pubDate>
+        <link>https://spillhistorie.no/2026/11/16/epic-pinball-med-roar-granevang/</link>        <pubDate>Mon, 16 Nov 2026 10:25:00 +0100</pubDate>
         <guid isPermaLink="false">cdspill.podbean.com/05f3d818-678b-3beb-aee4-f5508367677c</guid>
                                     <description>&lt;p&gt;Epic Pinball var "nok et flipperspill" på starten av 90-tallet. Denne gangen var Epic MegaGames og Digital Extremes som sto for Epic Pinball med hele 13 ulike brett å prøve seg på. Vi har testet og vurdert alle. Heldigvis ikke alene, men med vår kjære Roar "Spruceman" Granevang.&lt;/p&gt;
 
@@ -83,7 +170,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>14</itunes:season>
         <itunes:episode>139</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Epic_Pinballbkmke.png"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/d4zpv77pmjusdx3g/EpicPinball.vtt?v=6af6e9c7-1b0ca" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Epic_Pinballbkmke.png"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/d4zpv77pmjusdx3g/EpicPinball.vtt?v=6b060240-1b0ca" type="text/vtt" language="no"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="4 (#139)">139</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/roar-granevang-107tehTONy" img="https://creator-images.podchaser.com/f612968bfc92c75a5cf078e5c1f623c1.jpeg">Roar Granevang</podcast:person><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3n2gamuxexk2i" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
@@ -203,7 +290,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>14</itunes:season>
         <itunes:episode>137</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/caesar-iii.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/umbtfksjqtb4kq4q/CaesarIII.vtt?v=6af69028-263f4" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/caesar-iii.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/umbtfksjqtb4kq4q/CaesarIII.vtt?v=6b020b1d-263f4" type="text/vtt" language="no"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="2 (#137)">137</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/tor-andre-kiil-morkved-107tjRYvfY" img="https://creator-images.podchaser.com/89bd64cfae550b51f3e4e8a15294938f.jpeg">Tor-Andre Kiil Mørkved</podcast:person><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3mxo4o3dgis2w" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
@@ -262,7 +349,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>14</itunes:season>
         <itunes:episode>136</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/StarTrekUnity-scaled.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/nvezmnpuf2dtjzg9/Unity.vtt?v=6af45d8c-1a971" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/StarTrekUnity-scaled.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/nvezmnpuf2dtjzg9/Unity.vtt?v=6affde0b-1a971" type="text/vtt" language="no"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="1 (#136)">136</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/jostein-hakestad-107tZxOPnX">Jostein Hakestad</podcast:person><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3mvzlnps5b22q" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
@@ -307,7 +394,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>13</itunes:season>
         <itunes:episode>135</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/test-drive-iii-the-passion.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/vszgmj4mne7avyds/TestDrive3.vtt?v=6a441977-14972" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/test-drive-iii-the-passion.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/vszgmj4mne7avyds/TestDrive3.vtt?v=6afc02b7-14972" type="text/vtt" language="no"/>
         <podcast:season name="Vår 2026">13</podcast:season>
         <podcast:episode display="13 (#135)">135</podcast:episode><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3mpxnn7xbbs2r" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
     <item>
@@ -1211,7 +1298,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>12</itunes:season>
         <itunes:episode>124</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1985.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/wuw64fvqeaj7sxj7/1985.vtt?v=6af4010f-1da74" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1985.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/wuw64fvqeaj7sxj7/1985.vtt?v=6afc0cde-1da74" type="text/vtt" language="no"/>
         <podcast:season name="Høst 2025">12</podcast:season>
         <podcast:episode display="6 (#124)">124</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/erlend-fiddan-107tefDhsD" img="https://creator-images.podchaser.com/85764bf571e1d27104e4bff41375c02d.jpeg">Erlend Fiddan</podcast:person>
@@ -1334,7 +1421,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>12</itunes:season>
         <itunes:episode>122</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Rainbox6.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/5ivuz39g5we9egh8/RainbowSix.vtt?v=6af63482-1cc58" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Rainbox6.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/5ivuz39g5we9egh8/RainbowSix.vtt?v=6b0235ca-1cc58" type="text/vtt" language="no"/>
         <podcast:season name="Høst 2025">12</podcast:season>
         <podcast:episode display="4 (#122)">122</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/trond-sneas-skauge-107tZzfTkm">Trond Sneås Skauge</podcast:person><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3m5be22semc2x" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
@@ -1436,7 +1523,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>12</itunes:season>
         <itunes:episode>120</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TotalAn_ttpqnw.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/zpmph4wwmwniy9gd/TA.vtt?v=6ae092f7-23005" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TotalAn_ttpqnw.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/zpmph4wwmwniy9gd/TA.vtt?v=6afb5de7-23005" type="text/vtt" language="no"/>
         <podcast:season name="Høst 2025">12</podcast:season>
         <podcast:episode display="2 (#120)">120</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/roar-granevang-107tehTONy" img="https://creator-images.podchaser.com/f612968bfc92c75a5cf078e5c1f623c1.jpeg">Roar Granevang</podcast:person><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3m32sekkko22s" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
@@ -1552,7 +1639,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>11</itunes:season>
         <itunes:episode>118</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Duke3D.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/udx6zz6dcn2gp8v9/DukeNukem3D.vtt?v=6af60fa3-21ef1" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Duke3D.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/udx6zz6dcn2gp8v9/DukeNukem3D.vtt?v=6afb5dfa-21ef1" type="text/vtt" language="no"/>
         <podcast:season name="Vår 2025">11</podcast:season>
         <podcast:episode display="13 (#118)">118</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/oystein-sakspapir-wear-henriksen-107txPsxIm">Øystein Henriksen</podcast:person>
@@ -4140,7 +4227,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>7</itunes:season>
         <itunes:episode>70</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/dstroy2.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/8rhfnqae64ndey2s/DStroy.vtt?v=6aec315a-15080" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/dstroy2.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/8rhfnqae64ndey2s/DStroy.vtt?v=6b000c46-15080" type="text/vtt" language="no"/>
         <podcast:season name="Vår 2023">7</podcast:season>
         <podcast:episode display="4 (#70)">70</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/anette-vik-j%C3%B8sendal-107tZxOgVx" img="https://creator-images.podchaser.com/c82bfe635643f24d15b127b729cc81d3.jpeg">Anette Vik Jøsendal</podcast:person></item>
@@ -4223,7 +4310,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>7</itunes:season>
         <itunes:episode>68</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/paperboy_square65abo.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/h6crsw6agrwiguun/Paperboy.vtt?v=69e5ec3e-1390c" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/paperboy_square65abo.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/h6crsw6agrwiguun/Paperboy.vtt?v=6afc0b89-1390c" type="text/vtt" language="no"/>
         <podcast:season name="Vår 2023">7</podcast:season>
         <podcast:episode display="2 (#68)">68</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/hakon-puntervold-107tZxOga5">Håkon Puntervold</podcast:person></item>
@@ -4332,7 +4419,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>6</itunes:season>
         <itunes:episode>66</itunes:episode>
         <itunes:episodeType>bonus</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/MartinAlper_9nvcpx.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/frdriz43jzdqqwgf/transcript_2_6q2ae.vtt?v=6ae0bcbf-574d" type="text/vtt" language="en"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/MartinAlper_9nvcpx.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/frdriz43jzdqqwgf/transcript_2_6q2ae.vtt?v=6afb9d1f-574d" type="text/vtt" language="en"/>
         <podcast:season name="Høst 2022">6</podcast:season>
         <podcast:episode display="9 (#66)">66</podcast:episode></item>
     <item>

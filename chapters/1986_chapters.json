@@ -1,0 +1,634 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Intro",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1986.jpg"
+    },
+    {
+      "startTime": 0.41,
+      "title": "cd SPILL",
+      "img": "https://pbcdn1.podbean.com/imglogo/image-logo/7653866/cdSPILL_qsiy74.jpg"
+    },
+    {
+      "startTime": 76.634,
+      "title": "Spillåret 1986",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1986.jpg"
+    },
+    {
+      "startTime": 219.941,
+      "title": "Hva skjedde i 1986?"
+    },
+    {
+      "startTime": 353.98,
+      "title": "Hans Arne Jacobsen"
+    },
+    {
+      "startTime": 425.341,
+      "title": "Bubble Bobble",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/bubbob.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/bubble-bobble-med-anette-j%C3%B8sendal/id1502143710?i=1000550266464"
+    },
+    {
+      "startTime": 502.706,
+      "title": "Backgammon",
+      "url": "https://www.mobygames.com/game/73704"
+    },
+    {
+      "startTime": 571.183,
+      "title": "Shanghai",
+      "url": "https://en.wikipedia.org/wiki/Shanghai_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/4/49/Shanghai_video_game_cover.jpg"
+    },
+    {
+      "startTime": 685.148,
+      "title": "Neverfjord"
+    },
+    {
+      "startTime": 836.141,
+      "title": "Ghosts 'N Goblins",
+      "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/a1/GhostsnGoblins_flyer.jpg"
+    },
+    {
+      "startTime": 878.152,
+      "title": "Defender of the Crown",
+      "url": "https://en.wikipedia.org/wiki/Defender_of_the_Crown",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/09/DefenderOfTheCrown.jpg"
+    },
+    {
+      "startTime": 978.278,
+      "title": "The Games: Winter Challenge",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/thegames.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-games-winter-challenge/id1502143710?i=1000606028564"
+    },
+    {
+      "startTime": 1023.7,
+      "title": "Winter Games",
+      "url": "https://en.wikipedia.org/wiki/Winter_Games",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/74/Winter_Games_Coverart.png"
+    },
+    {
+      "startTime": 1106.735,
+      "title": "Mats Lindh",
+      "url": "https://en.wikipedia.org/wiki/Chessmaster_2000",
+      "img": "https://upload.wikimedia.org/wikipedia/en/b/bc/Chessmaster_2000_cover.png"
+    },
+    {
+      "startTime": 1203.143,
+      "title": "The Chessmaster 2000",
+      "url": "https://en.wikipedia.org/wiki/Chessmaster_2000",
+      "img": "https://upload.wikimedia.org/wikipedia/en/b/bc/Chessmaster_2000_cover.png"
+    },
+    {
+      "startTime": 1217.6,
+      "title": "Battle Chess",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/BattleChess_v2b2eg3.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/battle-chess-med-aleksikon/id1502143710?i=1000610348850"
+    },
+    {
+      "startTime": 1231.1,
+      "title": "The Chessmaster 2000",
+      "toc": false,
+      "url": "https://en.wikipedia.org/wiki/Chessmaster_2000",
+      "img": "https://upload.wikimedia.org/wikipedia/en/b/bc/Chessmaster_2000_cover.png"
+    },
+    {
+      "startTime": 1345.25,
+      "title": "Brickwar",
+      "url": "https://www.mobygames.com/game/70679/brickwar/"
+    },
+    {
+      "startTime": 1395.832,
+      "title": "Arkanoid",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/arkanoid.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/arkanoid/id1502143710?i=1000490430816"
+    },
+    {
+      "startTime": 1474.419,
+      "title": "Roar Granevang"
+    },
+    {
+      "startTime": 1551.398,
+      "title": "Space Quest: The Sarien Encounter",
+      "url": "https://en.wikipedia.org/wiki/Space_Quest_I",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/SierraOnLine-Box-SpaceQuest1_EGA.jpg/1280px-SierraOnLine-Box-SpaceQuest1_EGA.jpg"
+    },
+    {
+      "startTime": 1669.687,
+      "title": "Ghostbusters",
+      "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/c/c8/Gb_box_cover.jpg"
+    },
+    {
+      "startTime": 1767.247,
+      "title": "Might and Magic: Book One - The Secret of the Inner Sanctum",
+      "url": "https://en.wikipedia.org/wiki/Might_and_Magic_Book_One:_The_Secret_of_the_Inner_Sanctum",
+      "img": "https://upload.wikimedia.org/wikipedia/en/8/8b/M%26MI.jpg"
+    },
+    {
+      "startTime": 1791.645,
+      "title": "Heroes of Might & Magic",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/homm_phoenix_epu2qp.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/heroes-of-might-magic-med-aleksikon-og-torbj%C3%B8rn-preus-schou/id1502143710?i=1000506502475"
+    },
+    {
+      "startTime": 1846.945,
+      "title": "Andreas Hedemann"
+    },
+    {
+      "startTime": 1928.223,
+      "title": "Mer Arkanoid",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/arkanoid.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/arkanoid/id1502143710?i=1000490430816"
+    },
+    {
+      "startTime": 2001.991,
+      "title": "James Bond 007: Goldfinger",
+      "url": "https://en.wikipedia.org/wiki/James_Bond_007:_Goldfinger"
+    },
+    {
+      "startTime": 2184.222,
+      "title": "Mattis Folkestad",
+      "url": "https://en.wikipedia.org/wiki/The_Sacred_Armour_of_Antiriad",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/72/Antiriad.jpg"
+    },
+    {
+      "startTime": 2255.55,
+      "title": "Rad Warrior",
+      "url": "https://en.wikipedia.org/wiki/The_Sacred_Armour_of_Antiriad",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/72/Antiriad.jpg"
+    },
+    {
+      "startTime": 2308.623,
+      "title": "OutRun",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/OutRun_fjiib8.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/outrun-med-mats-lindh/id1502143710?i=1000738078522"
+    },
+    {
+      "startTime": 2382.207,
+      "title": "Audun Rodem",
+      "url": "https://en.wikipedia.org/wiki/Karateka_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/e/ef/Karateka_Coverart.png"
+    },
+    {
+      "startTime": 2476.942,
+      "title": "Karateka",
+      "url": "https://en.wikipedia.org/wiki/Karateka_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/e/ef/Karateka_Coverart.png"
+    },
+    {
+      "startTime": 2577.594,
+      "title": "The Black Cauldron",
+      "url": "https://en.wikipedia.org/wiki/The_Black_Cauldron_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/c/cb/Blackcauldron9.jpg"
+    },
+    {
+      "startTime": 2732.72,
+      "title": "David Skaufjord"
+    },
+    {
+      "startTime": 2870.156,
+      "title": "King's Quest III: To Heir Is Human",
+      "url": "https://en.wikipedia.org/wiki/King's_Quest_III",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/SierraOnLine-Box-KingsQuest3.jpg/1280px-SierraOnLine-Box-KingsQuest3.jpg"
+    },
+    {
+      "startTime": 2989.26,
+      "title": "Erlend Fiddan",
+      "url": "https://en.wikipedia.org/wiki/World_Games_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/c/c3/World_Games_cover.jpg"
+    },
+    {
+      "startTime": 3129.461,
+      "title": "World Games",
+      "url": "https://en.wikipedia.org/wiki/World_Games_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/c/c3/World_Games_cover.jpg"
+    },
+    {
+      "startTime": 3207.683,
+      "title": "Summer Games II",
+      "url": "https://en.wikipedia.org/wiki/Summer_Games_II",
+      "img": "https://upload.wikimedia.org/wikipedia/en/4/43/Summer_Games_2_cover.jpg"
+    },
+    {
+      "startTime": 3285.717,
+      "title": "Moonmist",
+      "url": "https://en.wikipedia.org/wiki/Moonmist",
+      "img": "https://upload.wikimedia.org/wikipedia/en/6/6a/Moonmist_box_art.jpg"
+    },
+    {
+      "startTime": 3385.537,
+      "title": "Kent William Innholt"
+    },
+    {
+      "startTime": 3525.271,
+      "title": "Leather Goddesses of Phobos!",
+      "url": "https://en.wikipedia.org/wiki/Leather_Goddesses_of_Phobos",
+      "img": "https://upload.wikimedia.org/wikipedia/en/f/f0/Leather_Goddesses_of_Phobos_boxart.jpg"
+    },
+    {
+      "startTime": 3612,
+      "title": "The Fellowship of the Ring",
+      "url": "https://en.wikipedia.org/wiki/Lord_of_the_Rings:_Game_One",
+      "img": "https://upload.wikimedia.org/wikipedia/en/6/61/Lord_of_the_Rings_Game_One.jpg"
+    },
+    {
+      "startTime": 3736.848,
+      "title": "Martin Gjesdal"
+    },
+    {
+      "startTime": 3855.338,
+      "title": "Mer Defender of the Crown",
+      "url": "https://en.wikipedia.org/wiki/Defender_of_the_Crown",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/09/DefenderOfTheCrown.jpg"
+    },
+    {
+      "startTime": 3906.298,
+      "title": "Dune II",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Dune2.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/dune-ii/id1502143710?i=1000472724511"
+    },
+    {
+      "startTime": 3918.47,
+      "title": "Tetris",
+      "url": "https://www.mobygames.com/game/6209"
+    },
+    {
+      "startTime": 4056.31,
+      "title": "Tetris-filmen",
+      "url": "https://en.wikipedia.org/wiki/Tetris_(film)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/b/b1/Tetris_poster.jpg"
+    },
+    {
+      "startTime": 4126.399,
+      "title": "Where in the U.S.A. Is Carmen Sandiego?",
+      "url": "https://en.wikipedia.org/wiki/Where_in_the_U.S.A._Is_Carmen_Sandiego%3F_(1986_video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/c/cb/Where_in_the_U.S.A._Is_Carmen_Sandiego%3F.jpg"
+    },
+    {
+      "startTime": 4195.974,
+      "title": "Remi Jakobsen",
+      "url": "https://en.wikipedia.org/wiki/King's_Quest_III",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/SierraOnLine-Box-KingsQuest3.jpg/1280px-SierraOnLine-Box-KingsQuest3.jpg"
+    },
+    {
+      "startTime": 4351.203,
+      "title": "Mer King's Quest III",
+      "url": "https://en.wikipedia.org/wiki/King's_Quest_III",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/SierraOnLine-Box-KingsQuest3.jpg/1280px-SierraOnLine-Box-KingsQuest3.jpg"
+    },
+    {
+      "startTime": 4403.771,
+      "title": "Trinity",
+      "url": "https://en.wikipedia.org/wiki/Trinity_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/04/Trinity_box_art.jpg"
+    },
+    {
+      "startTime": 4476.86,
+      "title": "Andre Nordstrand",
+      "url": "https://podcasts.apple.com/podcast/pappskaller/id1850792466",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/62/9f/76/629f76c8-4024-ec5e-a972-3c00cbdb2ea6/mza_3872716174584424471.jpg/600x600bb.jpg"
+    },
+    {
+      "startTime": 4600.737,
+      "title": "Indiana Jones and the Fate of Atlantis",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Indy_atlantis_9jhqt9.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/indiana-jones-and-the-fate-of-atlantis-med-eirik-gjerl%C3%B8w/id1502143710?i=1000634591502"
+    },
+    {
+      "startTime": 4617.751,
+      "title": "Space Quest: The Sarien Encounter",
+      "url": "https://en.wikipedia.org/wiki/Space_Quest_I",
+      "toc": false,
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/SierraOnLine-Box-SpaceQuest1_EGA.jpg/1280px-SierraOnLine-Box-SpaceQuest1_EGA.jpg"
+    },
+    {
+      "startTime": 4644.52,
+      "title": "Starflight",
+      "url": "https://en.wikipedia.org/wiki/Starflight",
+      "img": "https://upload.wikimedia.org/wikipedia/en/1/1c/Starflight_cover.jpg"
+    },
+    {
+      "startTime": 4752.718,
+      "title": "Terje Høiback"
+    },
+    {
+      "startTime": 4917.694,
+      "title": "Alter Ego",
+      "url": "https://en.wikipedia.org/wiki/Alter_Ego_(1986_video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/2/27/Alter-ego-front-cover.jpg"
+    },
+    {
+      "startTime": 4993.234,
+      "title": "Conflict in Vietnam",
+      "url": "https://store.steampowered.com/app/1703060/",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1703060/library_600x900_2x.jpg"
+    },
+    {
+      "startTime": 5099.271,
+      "title": "Anders Ekroll",
+      "url": "https://en.wikipedia.org/wiki/Gunship_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/a4/Gunship_%28video_game_-_box_art%29.jpg"
+    },
+    {
+      "startTime": 5180.655,
+      "title": "Gunship",
+      "url": "https://en.wikipedia.org/wiki/Gunship_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/a4/Gunship_%28video_game_-_box_art%29.jpg"
+    },
+    {
+      "startTime": 5261.914,
+      "title": "Ninja",
+      "url": "https://en.wikipedia.org/wiki/Ninja_(1986_video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/a6/Ninja_1986_cover_8bit.png"
+    },
+    {
+      "startTime": 5338.282,
+      "title": "Kommentarer fra sosiale medier",
+      "img": "https://mrmamen.github.io/podcast-feed-updater/chapters/images/social_media.jpg"
+    },
+    {
+      "startTime": 5447.131,
+      "title": "The Hobbit",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TheHobbit_94kjjc.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-hobbit-live-med-roar-granevang/id1502143710?i=1000767162703"
+    },
+    {
+      "startTime": 5482.831,
+      "title": "Stunt Car Racer",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/stunt_car_racer8j1ee.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/stunt-car-racer-med-terje-h%C3%B8iback/id1502143710?i=1000749935760"
+    },
+    {
+      "startTime": 5520.731,
+      "title": "World Games",
+      "toc": false,
+      "url": "https://en.wikipedia.org/wiki/World_Games_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/c/c3/World_Games_cover.jpg"
+    },
+    {
+      "startTime": 5555.631,
+      "title": "Starflight",
+      "url": "https://en.wikipedia.org/wiki/Starflight",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/1/1c/Starflight_cover.jpg"
+    },
+    {
+      "startTime": 5580.631,
+      "title": "The Settlers II: Veni, Vidi, Vici",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Settlers.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-settlers-ii-veni-vidi-vici-med-erlend-fiddan/id1502143710?i=1000653875714"
+    },
+    {
+      "startTime": 5646.231,
+      "title": "Constructor",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/constructor.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/constructor-med-eirik-gjerl%C3%B8w/id1502143710?i=1000761057313"
+    },
+    {
+      "startTime": 5689.131,
+      "title": "Space Quest: The Sarien Encounter",
+      "url": "https://en.wikipedia.org/wiki/Space_Quest_I",
+      "toc": false,
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/SierraOnLine-Box-SpaceQuest1_EGA.jpg/1280px-SierraOnLine-Box-SpaceQuest1_EGA.jpg"
+    },
+    {
+      "startTime": 5695.965,
+      "title": "The Dig",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TheDig.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-dig-med-martin-gjesdal-og-kent-william-innholt/id1502143710?i=1000747661049"
+    },
+    {
+      "startTime": 5742.351,
+      "title": "Star Trek: The Next Generation - A Final Unity",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/StarTrekUnity-scaled.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/star-trek-the-next-generation-a-final-unity-med/id1502143710?i=1000790896558"
+    },
+    {
+      "startTime": 5781.905,
+      "title": "The Legend of Zelda",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/4/41/Legend_of_zelda_cover_%28with_cartridge%29_gold.png"
+    },
+    {
+      "startTime": 5836.205,
+      "title": "Kid Icarus",
+      "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/b/b1/Kid_Icarus_NES_box_art.png"
+    },
+    {
+      "startTime": 5862.256,
+      "title": "Castlevania",
+      "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/5/51/Castlevania_1_cover.png"
+    },
+    {
+      "startTime": 5888.93,
+      "title": "Kommentarer fra Bluesky",
+      "img": "https://mrmamen.github.io/podcast-feed-updater/chapters/images/social_media.jpg"
+    },
+    {
+      "startTime": 5948.839,
+      "title": "Winter Games",
+      "url": "https://en.wikipedia.org/wiki/Winter_Games",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/74/Winter_Games_Coverart.png"
+    },
+    {
+      "startTime": 5973.437,
+      "title": "Test Drive III: The Passion",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/test-drive-iii-the-passion.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/test-drive-iii-the-passion/id1502143710?i=1000775610126"
+    },
+    {
+      "startTime": 6008.985,
+      "title": "King's Quest III: To Heir Is Human",
+      "url": "https://en.wikipedia.org/wiki/King's_Quest_III",
+      "toc": false,
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/SierraOnLine-Box-KingsQuest3.jpg/1280px-SierraOnLine-Box-KingsQuest3.jpg"
+    },
+    {
+      "startTime": 6048.593,
+      "title": "The Hobbit",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TheHobbit_94kjjc.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-hobbit-live-med-roar-granevang/id1502143710?i=1000767162703"
+    },
+    {
+      "startTime": 6090.789,
+      "title": "Sigve kårer GOTY 1986",
+      "url": "https://en.wikipedia.org/wiki/The_Sacred_Armour_of_Antiriad",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/72/Antiriad.jpg"
+    },
+    {
+      "startTime": 6168.47,
+      "title": "MrMamen kårer GOTY 1986",
+      "url": "https://en.wikipedia.org/wiki/King's_Quest_III",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/SierraOnLine-Box-KingsQuest3.jpg/1280px-SierraOnLine-Box-KingsQuest3.jpg"
+    },
+    {
+      "startTime": 6217.778,
+      "title": "Årets episoder"
+    },
+    {
+      "startTime": 6254.54,
+      "title": "The Dig",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TheDig.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-dig-med-martin-gjesdal-og-kent-william-innholt/id1502143710?i=1000747661049"
+    },
+    {
+      "startTime": 6265.854,
+      "title": "Stunt Car Racer",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/stunt_car_racer8j1ee.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/stunt-car-racer-med-terje-h%C3%B8iback/id1502143710?i=1000749935760"
+    },
+    {
+      "startTime": 6270.754,
+      "title": "Boppin'",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Boppin.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/boppin/id1502143710?i=1000752406336"
+    },
+    {
+      "startTime": 6275.154,
+      "title": "Shufflepuck Cafe",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/shufflepuck_8jwezd.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/shufflepuck-cafe-med-lasse-s%C3%B8rnes/id1502143710?i=1000755529066"
+    },
+    {
+      "startTime": 6286.167,
+      "title": "Aleksikons påskelabyrint 2026",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/p_skeapnm4.jpg"
+    },
+    {
+      "startTime": 6295.154,
+      "title": "Constructor",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/constructor.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/constructor-med-eirik-gjerl%C3%B8w/id1502143710?i=1000761057313"
+    },
+    {
+      "startTime": 6301.467,
+      "title": "Close Combat",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/close_combat_gjc49p.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/close-combat-med-hans-arne-jacobsen/id1502143710?i=1000763762747"
+    },
+    {
+      "startTime": 6310.867,
+      "title": "The Hobbit",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TheHobbit_94kjjc.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-hobbit-live-med-roar-granevang/id1502143710?i=1000767162703"
+    },
+    {
+      "startTime": 6325.367,
+      "title": "Thexder",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/thexder.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/thexder/id1502143710?i=1000769436991"
+    },
+    {
+      "startTime": 6329.567,
+      "title": "Magic Carpet",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/magic_carpet_square_b88zf5.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/magic-carpet-med-lasse-s%C3%B8rnes/id1502143710?i=1000771653854"
+    },
+    {
+      "startTime": 6334.167,
+      "title": "cd SPÆLLEGAL",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/tiltcast5.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/cd-sp%C3%A6llegal-live-fra-tiltcast-5-0/id1502143710?i=1000773678215"
+    },
+    {
+      "startTime": 6345.67,
+      "title": "Test Drive III: The Passion",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/test-drive-iii-the-passion.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/test-drive-iii-the-passion/id1502143710?i=1000775610126"
+    },
+    {
+      "startTime": 6349.267,
+      "title": "Star Trek: The Next Generation - A Final Unity",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/StarTrekUnity-scaled.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/star-trek-the-next-generation-a-final-unity-med/id1502143710?i=1000790896558"
+    },
+    {
+      "startTime": 6358.467,
+      "title": "Caesar III",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/caesar-iii.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/caesar-iii-med-tor-andre-kiil-m%C3%B8rkved/id1502143710?i=1000795914773"
+    },
+    {
+      "startTime": 6363.367,
+      "title": "Incubation: Time Is Running Out",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/incubation-time-is-running-out.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/incubation-time-is-running-out-med-andr%C3%A9-nordstrand/id1502143710?i=1000799363086"
+    },
+    {
+      "startTime": 6368.67,
+      "title": "Epic Pinball",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Epic_Pinballbkmke.png",
+      "url": "https://podcasts.apple.com/no/podcast/epic-pinball-med-roar-granevang/id1502143710?i=1000802241504"
+    },
+    {
+      "startTime": 6379.752,
+      "title": "Sigve kårer beste spill vi pratet om i 2026",
+      "url": "https://podcasts.apple.com/podcast/constructor-med-eirik-gjerl%C3%B8w/id1502143710?i=1000761057313",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/constructor.jpg"
+    },
+    {
+      "startTime": 6466.268,
+      "title": "MrMamen kårer beste spill vi pratet om i 2026",
+      "url": "https://podcasts.apple.com/no/podcast/caesar-iii-med-tor-andre-kiil-m%C3%B8rkved/id1502143710?i=1000795914773",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/caesar-iii.jpg"
+    },
+    {
+      "startTime": 6573.756,
+      "title": "Mamen kårer cd SPILLs beste episode i 2026",
+      "url": "https://podcasts.apple.com/no/podcast/the-dig-med-martin-gjesdal-og-kent-william-innholt/id1502143710?i=1000747661049",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TheDig.jpg"
+    },
+    {
+      "startTime": 6659.772,
+      "title": "Sigve kårer cd SPILLs beste episode i 2026",
+      "url": "https://podcasts.apple.com/no/podcast/the-hobbit-live-med-roar-granevang/id1502143710?i=1000767162703",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TheHobbit_94kjjc.jpg"
+    },
+    {
+      "startTime": 6738.67,
+      "title": "Hva gjør vi i episode 150?"
+    },
+    {
+      "startTime": 6808.293,
+      "title": "Neste episode"
+    }
+  ]
+}
