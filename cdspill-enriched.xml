@@ -9,7 +9,7 @@
     <description>En retrospillpodcast med utelukkende fokus på gamle PC-spill. Vi prater om både legendariske DOS-spill fra 80-tallet, og obskure Windows-spill fra 90-tallet. Våre Amiga-venner sier det er mange godbiter fra deres sfære også. Vi håper dere koser dere med nostalgien og lærer litt underveis.</description>
     <pubDate>Mon, 30 Nov 2026 09:16:00 +0100</pubDate>
     <generator>podcast-feed-updater v1.0 (enriched from Podbean)</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 10:36:41 +0100</lastBuildDate><language>no</language>
+    <lastBuildDate>Mon, 30 Nov 2026 10:47:33 +0100</lastBuildDate><language>no</language>
     <spotify:countryOfOrigin>no</spotify:countryOfOrigin>
     <copyright>Copyright 2026 All Rights Reserved</copyright>
     <category>Leisure:Video Games</category>
@@ -52,7 +52,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>14</itunes:season>
         <itunes:episode>140</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1986.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/2m72tpzsdm26uh2t/1986.vtt?v=6b0b5aba-27c21" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1986.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/2m72tpzsdm26uh2t/1986.vtt?v=6b0d45da-27c1d" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1986_chapters.json?v=3c9406af" type="application/json"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="5 (#140)">140</podcast:episode></item>
@@ -75,8 +75,8 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>14</itunes:season>
         <itunes:episode>139</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Epic_Pinballbkmke.png"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/d4zpv77pmjusdx3g/EpicPinball.vtt?v=6b060240-1b0ca" type="text/vtt" language="no"/>
-        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/EpicPinball_chapters.json?v=e1750e3c" type="application/json"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Epic_Pinballbkmke.png"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/d4zpv77pmjusdx3g/EpicPinball.vtt?v=6b0d45da-1b0ca" type="text/vtt" language="no"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/EpicPinball_chapters.json?v=04656acf" type="application/json"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="4 (#139)">139</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/roar-granevang-107tehTONy" img="https://creator-images.podchaser.com/f612968bfc92c75a5cf078e5c1f623c1.jpeg">Roar Granevang</podcast:person><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3n2gamuxexk2i" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
