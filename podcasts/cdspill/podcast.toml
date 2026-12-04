@@ -205,7 +205,7 @@ episode_number_format = " (#{episode})"
 
 [variants.spotify]
 feed = "cdspill-spotify.xml"
-shift_latest_pubdate_hours = 3
+shift_latest_pubdate_hours = 168
 
 [variants.fallback-test]
 feed_prefix = "cdspill-test-"
