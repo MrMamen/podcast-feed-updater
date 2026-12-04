@@ -9,7 +9,7 @@
     <description>En retrospillpodcast med utelukkende fokus på gamle PC-spill. Vi prater om både legendariske DOS-spill fra 80-tallet, og obskure Windows-spill fra 90-tallet. Våre Amiga-venner sier det er mange godbiter fra deres sfære også. Vi håper dere koser dere med nostalgien og lærer litt underveis.</description>
     <pubDate>Mon, 30 Nov 2026 09:16:00 +0100</pubDate>
     <generator>podcast-feed-updater v1.0 (enriched from Podbean)</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 11:01:45 +0100</lastBuildDate><language>no</language>
+    <lastBuildDate>Fri, 04 Dec 2026 08:42:32 +0100</lastBuildDate><language>no</language>
     <spotify:countryOfOrigin>no</spotify:countryOfOrigin>
     <copyright>Copyright 2026 All Rights Reserved</copyright>
     <category>Leisure:Video Games</category>
@@ -54,9 +54,24 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:episode>140</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
         <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1986.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/2m72tpzsdm26uh2t/1986.vtt?v=6b0d45da-27c1d" type="text/vtt" language="no"/>
-        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1986_chapters.json?v=3c9406af" type="application/json"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1986_chapters.json?v=f7556245" type="application/json"/>
         <podcast:season name="Høst 2026">14</podcast:season>
-        <podcast:episode display="5 (#140)">140</podcast:episode><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3n3jeecow4c2p" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
+        <podcast:episode display="5 (#140)">140</podcast:episode>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/jan-anders-ekroll-107tekt7yb">Anders Ekroll</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/andreas-hedemann-107tZxQKsJ" img="https://creator-images.podchaser.com/d88195bef7df62e72d49db5cedf2f96b.jpeg">Andreas Hedemann</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/andre-nordstrand-108CiDuyRg" img="https://creator-images.podchaser.com/567f23a4da22ee25af8332827eca7dbb.jpeg">André Nordstrand</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/audun-rodem-107tZxOPfL" img="https://creator-images.podchaser.com/fad6c8b6b52c7aa8e1c66b45625cde88.jpeg">Audun Rodem</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/david-skaufjord-107tssHm8i" img="https://creator-images.podchaser.com/bd46ce44ee7dc7e8bfe0edf0cdb18d89.jpeg">David Skaufjord</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/erlend-fiddan-107tefDhsD" img="https://creator-images.podchaser.com/85764bf571e1d27104e4bff41375c02d.jpeg">Erlend Fiddan</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/hans-arne-jacobsen-107toAUy2R">Hans Arne Jacobsen</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/kent-william-innholt-107txWh3uK">Kent William Innholt</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/lasse-sornes-107u2Fbid9">Lasse Sørnes</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/martin-gjesdal-107tjKjRt1" img="https://creator-images.podchaser.com/3cc8055c0568d0c6707d03964e6f6559.jpeg">Martin Gjesdal</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/mats-lindh-107u25OzEC">Mats Lindh</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/mattis-folkestad-107tjUwSnu">Mattis Folkestad</podcast:person>
+        <podcast:person role="guest">Remi Jakobsen</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/roar-granevang-107tehTONy" img="https://creator-images.podchaser.com/f612968bfc92c75a5cf078e5c1f623c1.jpeg">Roar Granevang</podcast:person>
+        <podcast:person role="guest" href="https://www.podchaser.com/creators/terje-hoiback-107tZxO8Lg" img="https://creator-images.podchaser.com/380a8aad2c76ec113246d8a012919ee7.jpeg">Terje Høiback</podcast:person><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3n3jeecow4c2p" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
     <item>
         <title>Epic Pinball med Roar Granevang</title>
         <itunes:title>Epic Pinball med Roar Granevang</itunes:title>
@@ -269,7 +284,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>13</itunes:season>
         <itunes:episode>132</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TheHobbit_94kjjc.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/8j3j55mt3694iwc4/Hobbit.vtt?v=69fd7d4a-11528" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TheHobbit_94kjjc.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/8j3j55mt3694iwc4/Hobbit.vtt?v=6b10fc7e-11528" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/hobbit_chapters.json?v=ae7ca784" type="application/json"/>
         <podcast:season name="Vår 2026">13</podcast:season>
         <podcast:episode display="10 (#132)">132</podcast:episode>
@@ -434,7 +449,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>13</itunes:season>
         <itunes:episode>128</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Boppin.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/9z4sn64mqnd8pmib/Boppin.vtt?v=69e12636-1b56c" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Boppin.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/9z4sn64mqnd8pmib/Boppin.vtt?v=6b0e6990-1b56c" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/Boppin_chapters.json?v=3eed31ed" type="application/json"/>
         <podcast:season name="Vår 2026">13</podcast:season>
         <podcast:episode display="6 (#128)">128</podcast:episode><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3mg2yecta522y" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
@@ -2662,7 +2677,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>4</itunes:season>
         <itunes:episode>44</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cd_spill_floppy_1991_86txsc.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/rjwh22x2tr7ibwc4/1991.vtt?v=69e6913e-188de" type="text/vtt" language="no"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cd_spill_floppy_1991_86txsc.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/rjwh22x2tr7ibwc4/1991.vtt?v=6b0ec5ed-188de" type="text/vtt" language="no"/>
         <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1991_chapters.json?v=94d240a4" type="application/json"/>
         <podcast:season name="Høst 2021">4</podcast:season>
         <podcast:episode display="9 (#44)">44</podcast:episode></item>
