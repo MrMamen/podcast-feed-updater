@@ -1,0 +1,390 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Velkommen til cd SPILL"
+    },
+    {
+      "startTime": 167.936,
+      "title": "Spillåret 1996"
+    },
+    {
+      "startTime": 344.89,
+      "title": "The Lost Paperboy"
+    },
+    {
+      "startTime": 502.961,
+      "title": "Command & Conquer: Red Alert"
+    },
+    {
+      "startTime": 806.416,
+      "title": "Heroes of Might and Magic II"
+    },
+    {
+      "startTime": 958.195,
+      "title": "Jagged Alliance: Deadly Games"
+    },
+    {
+      "startTime": 1168.204,
+      "title": "Clandestiny",
+      "url": "https://en.wikipedia.org/wiki/Clandestiny"
+    },
+    {
+      "startTime": 1299.744,
+      "title": "Terje Høiback",
+      "url": "https://podcasts.apple.com/no/podcast/spillegal/id1643972851"
+    },
+    {
+      "startTime": 1428.319,
+      "title": "Tunnel B1",
+      "url": "https://en.wikipedia.org/wiki/Tunnel_B1"
+    },
+    {
+      "startTime": 1480.727,
+      "title": "Death Rally",
+      "url": "https://en.wikipedia.org/wiki/Death_Rally"
+    },
+    {
+      "startTime": 1610.335,
+      "title": "Descent II",
+      "url": "https://en.wikipedia.org/wiki/Descent_II"
+    },
+    {
+      "startTime": 1719.301,
+      "title": "The Elder Scrolls II: Daggerfall",
+      "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_II:_Daggerfall"
+    },
+    {
+      "startTime": 1961.319,
+      "title": "Remi Jakobsen"
+    },
+    {
+      "startTime": 2071.665,
+      "title": "Quake"
+    },
+    {
+      "startTime": 2322.686,
+      "title": "Destruction Derby 2",
+      "url": "https://en.wikipedia.org/wiki/Destruction_Derby_2"
+    },
+    {
+      "startTime": 2406.12,
+      "title": "Tomb Raider"
+    },
+    {
+      "startTime": 2646.147,
+      "title": "Doom 2D"
+    },
+    {
+      "startTime": 2717.561,
+      "title": "Neverfjord"
+    },
+    {
+      "startTime": 2837.176,
+      "title": "Time Commando"
+    },
+    {
+      "startTime": 3019.323,
+      "title": "Full Tilt! Pinball",
+      "url": "https://en.wikipedia.org/wiki/Full_Tilt!_Pinball"
+    },
+    {
+      "startTime": 3121.557,
+      "title": "Martin Gjesdal",
+      "url": "https://podcasts.apple.com/no/podcast/diskettkameratene/id1824719119"
+    },
+    {
+      "startTime": 3200.354,
+      "title": "Quake",
+      "toc": false
+    },
+    {
+      "startTime": 3342.267,
+      "title": "Indiana Jones and His Desktop Adventures",
+      "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_His_Desktop_Adventures"
+    },
+    {
+      "startTime": 3521.426,
+      "title": "Leisure Suit Larry: Love for Sail!",
+      "url": "https://www.mobygames.com/game/32876"
+    },
+    {
+      "startTime": 3651.21,
+      "title": "Helge Børresen"
+    },
+    {
+      "startTime": 3801.857,
+      "title": "Toonstruck",
+      "url": "https://en.wikipedia.org/wiki/Toonstruck"
+    },
+    {
+      "startTime": 3894.699,
+      "title": "Big Red Racing",
+      "url": "https://en.wikipedia.org/wiki/Big_Red_Racing"
+    },
+    {
+      "startTime": 4062.513,
+      "title": "MechWarrior 2: Mercenaries",
+      "url": "https://en.wikipedia.org/wiki/MechWarrior_2:_Mercenaries"
+    },
+    {
+      "startTime": 4187.974,
+      "title": "Håkon Puntervold",
+      "url": "https://podcasts.apple.com/no/podcast/sp%C3%A6ll/id1498119699"
+    },
+    {
+      "startTime": 4277.93,
+      "title": "Death Rally",
+      "url": "https://en.wikipedia.org/wiki/Death_Rally",
+      "toc": false
+    },
+    {
+      "startTime": 4322.837,
+      "title": "Monster Truck Madness",
+      "url": "https://en.wikipedia.org/wiki/Monster_Truck_Madness"
+    },
+    {
+      "startTime": 4416.813,
+      "title": "Command & Conquer: The Covert Operations"
+    },
+    {
+      "startTime": 4543.835,
+      "title": "Orion Burger",
+      "url": "https://en.wikipedia.org/wiki/Orion_Burger"
+    },
+    {
+      "startTime": 4678.753,
+      "title": "Erlend Fiddan"
+    },
+    {
+      "startTime": 4822.663,
+      "title": "Sid Meier's Civilization II",
+      "url": "https://en.wikipedia.org/wiki/Civilization_II"
+    },
+    {
+      "startTime": 4977.952,
+      "title": "Road Rash"
+    },
+    {
+      "startTime": 5126.92,
+      "title": "Syndicate Wars"
+    },
+    {
+      "startTime": 5240.77,
+      "title": "Resident Evil",
+      "url": "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+    },
+    {
+      "startTime": 5456.889,
+      "title": "Eirik Gjerløw",
+      "url": "https://en.wikipedia.org/wiki/Civilization_II"
+    },
+    {
+      "startTime": 5547.367,
+      "title": "The Neverhood"
+    },
+    {
+      "startTime": 5642.738,
+      "title": "Armikrog",
+      "url": "https://en.wikipedia.org/wiki/Armikrog",
+      "toc": false
+    },
+    {
+      "startTime": 5701.489,
+      "title": "Maxis' Sim-spill"
+    },
+    {
+      "startTime": 5763.203,
+      "title": "Adrian Haugen",
+      "url": "https://podcasts.apple.com/no/podcast/sp%C3%A6ll/id1498119699"
+    },
+    {
+      "startTime": 5839.948,
+      "title": "Command & Conquer: Red Alert",
+      "toc": false
+    },
+    {
+      "startTime": 5887.567,
+      "title": "Heretic: Shadow of the Serpent Riders",
+      "url": "https://store.steampowered.com/app/2390/"
+    },
+    {
+      "startTime": 5981.784,
+      "title": "The Need for Speed: Special Edition"
+    },
+    {
+      "startTime": 6107.444,
+      "title": "Earthworm Jim",
+      "url": "https://www.mobygames.com/game/5131"
+    },
+    {
+      "startTime": 6209.146,
+      "title": "Audun Rodem"
+    },
+    {
+      "startTime": 6282.888,
+      "title": "Broken Sword: The Shadow of the Templars",
+      "url": "https://en.wikipedia.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars"
+    },
+    {
+      "startTime": 6409.345,
+      "title": "Duke Nukem 3D"
+    },
+    {
+      "startTime": 6539.891,
+      "title": "The Pandora Directive",
+      "url": "https://en.wikipedia.org/wiki/The_Pandora_Directive"
+    },
+    {
+      "startTime": 6720.714,
+      "title": "André Nordstrand",
+      "url": "https://podcasts.apple.com/no/podcast/pappskaller/id1850792466"
+    },
+    {
+      "startTime": 6794.389,
+      "title": "Wing Commander IV: The Price of Freedom"
+    },
+    {
+      "startTime": 6958.87,
+      "title": "Rise 2: Resurrection",
+      "url": "https://en.wikipedia.org/wiki/Rise_2:_Resurrection"
+    },
+    {
+      "startTime": 7028.655,
+      "title": "Transport Tycoon Deluxe"
+    },
+    {
+      "startTime": 7172.693,
+      "title": "Andreas Hedemann",
+      "url": "https://podcasts.apple.com/no/podcast/nerdelandslaget/id1458890552"
+    },
+    {
+      "startTime": 7238.91,
+      "title": "Duke Nukem 3D",
+      "toc": false
+    },
+    {
+      "startTime": 7253.981,
+      "title": "The Settlers II: Veni, Vidi, Vici"
+    },
+    {
+      "startTime": 7397.167,
+      "title": "Roar Granevang"
+    },
+    {
+      "startTime": 7457.529,
+      "title": "Heroes of Might and Magic 2",
+      "toc": false
+    },
+    {
+      "startTime": 7485.932,
+      "title": "fheroes2",
+      "url": "https://ihhub.github.io/fheroes2/",
+      "toc": false
+    },
+    {
+      "startTime": 7561.486,
+      "title": "Super Street Fighter II",
+      "url": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II"
+    },
+    {
+      "startTime": 7664.857,
+      "title": "Bubble Bobble also featuring Rainbow Islands"
+    },
+    {
+      "startTime": 7724.103,
+      "title": "Mats Lindh"
+    },
+    {
+      "startTime": 7802.74,
+      "title": "Big Red Racing",
+      "url": "https://en.wikipedia.org/wiki/Big_Red_Racing",
+      "toc": false
+    },
+    {
+      "startTime": 7845.753,
+      "title": "Hans Arne Jacobsen"
+    },
+    {
+      "startTime": 7884.444,
+      "title": "Close Combat"
+    },
+    {
+      "startTime": 7937.1,
+      "title": "Star Trek: Klingon",
+      "url": "https://en.wikipedia.org/wiki/Star_Trek:_Klingon"
+    },
+    {
+      "startTime": 7973.425,
+      "title": "Hind",
+      "url": "https://en.wikipedia.org/wiki/Hind_(video_game)"
+    },
+    {
+      "startTime": 8029.361,
+      "title": "Aleksikon"
+    },
+    {
+      "startTime": 8158.751,
+      "title": "Heroes of Might and Magic 2",
+      "toc": false
+    },
+    {
+      "startTime": 8202.786,
+      "title": "Kommentarer fra sosiale medier"
+    },
+    {
+      "startTime": 8497.105,
+      "title": "Beste mobyscores"
+    },
+    {
+      "startTime": 8524.739,
+      "title": "Grand Prix II",
+      "url": "https://en.wikipedia.org/wiki/Grand_Prix_2",
+      "toc": false
+    },
+    {
+      "startTime": 8573.536,
+      "title": "Command & Conquer: Red Alert",
+      "toc": false
+    },
+    {
+      "startTime": 8579.264,
+      "title": "Links LS: Legends in Sports",
+      "url": "https://www.mobygames.com/game/6208",
+      "toc": false
+    },
+    {
+      "startTime": 8638.616,
+      "title": "Mega Man X",
+      "url": "https://en.wikipedia.org/wiki/Mega_Man_X_(video_game)",
+      "toc": false
+    },
+    {
+      "startTime": 8673.474,
+      "title": "The Pandora Directive",
+      "url": "https://en.wikipedia.org/wiki/The_Pandora_Directive",
+      "toc": false
+    },
+    {
+      "startTime": 8683.13,
+      "title": "Puyo Puyo 2",
+      "url": "https://en.wikipedia.org/wiki/Puyo_Puyo_2",
+      "toc": false
+    },
+    {
+      "startTime": 8731.898,
+      "title": "Sigve kårer 1996s beste spill",
+      "url": "https://en.wikipedia.org/wiki/The_Settlers_II"
+    },
+    {
+      "startTime": 8911.111,
+      "title": "Mamen kårer 1996s beste spill",
+      "url": "https://en.wikipedia.org/wiki/The_Neverhood"
+    },
+    {
+      "startTime": 8989.925,
+      "title": "Takk for i år!"
+    }
+  ]
+}
