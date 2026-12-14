@@ -161,8 +161,6 @@ def enrich(cfg: PodcastConfig, *, use_cache: bool = False) -> str:
     title_rules = cfg.title_rules
 
     source = resolve_feed_source(cfg, use_cache)
-    if use_cache:
-        print(f"\n📁 Using local cache: {source}")
 
     enricher = FeedEnricher(source)
     enricher.fetch_feed()

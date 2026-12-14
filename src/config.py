@@ -115,6 +115,11 @@ class PodcastConfig:
         """Local copy of the source feed (``--local-cache``)."""
         return CACHE_DIR / f"{self.id}-original.xml"
 
+    @property
+    def cache_prev_path(self) -> Path:
+        """The cache before its last change, kept in case the new one is bad."""
+        return CACHE_DIR / f"{self.id}-original.prev.xml"
+
     # --- Publishing ---
 
     @property

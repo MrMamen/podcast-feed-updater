@@ -4,16 +4,17 @@ Enrich a podcast feed with Podcasting 2.0 tags, as configured in
 podcasts/<id>/podcast.toml.
 
 Usage:
-    uv run enrich.py                              # main enriched feed
-    uv run enrich.py --local-cache                # from the local copy of the source feed
+    uv run enrich.py                              # refresh the cache, then build the main feed
+    uv run enrich.py --local-cache                # build from the cache (when the source redirects)
     uv run enrich.py --variant youtube            # variant built on the published enriched feed
     uv run enrich.py --variant youtube --local-cache   # ... on output/<feed> instead
     uv run enrich.py --podcast cdspill ...        # pick the podcast (needed when there are several)
 
 Local cache:
-    For the main feed, --local-cache reads .cache/<id>-original.xml (download it
-    with: uv run guests.py cache). For variants it reads the enriched feed in
-    output/ (run the main feed first).
+    Without --local-cache the source feed is downloaded to .cache/<id>-original.xml
+    and the feed is built from it. If the source feed redirects, the run stops and
+    the cache is left untouched: use --local-cache then. For variants, --local-cache
+    reads the enriched feed in output/ (run the main feed first).
 
 Variants (see [variants] in podcast.toml):
     youtube        episode numbers in titles, chapter timestamps in descriptions
@@ -45,7 +46,7 @@ def main():
     parser.add_argument(
         "--local-cache",
         action="store_true",
-        help="Use local copies instead of fetching from the network (for testing/development)",
+        help="Build from local copies instead of fetching (use when the source feed redirects)",
     )
     args = parser.parse_args()
 
