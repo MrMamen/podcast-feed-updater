@@ -1,0 +1,465 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Velkommen til cd SPILL",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cd_spill_1996.jpg"
+    },
+    {
+      "startTime": 167.936,
+      "title": "Spillåret 1996",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cd_spill_1996.jpg"
+    },
+    {
+      "startTime": 344.89,
+      "title": "The Lost Paperboy",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/paperboy_square65abo.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/paperboy-med-h%C3%A5kon-puntervold/id1502143710?i=1000597238431"
+    },
+    {
+      "startTime": 502.961,
+      "title": "Command & Conquer: Red Alert",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/C_C_RA2a8to4.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/command-conquer-red-alert-med-aleksander-og-jostein/id1502143710?i=1000513906622"
+    },
+    {
+      "startTime": 806.416,
+      "title": "Heroes of Might and Magic II"
+    },
+    {
+      "startTime": 958.195,
+      "title": "Jagged Alliance: Deadly Games",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/DeadlyGames.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/jagged-alliance-med-roar-granevang/id1502143710?i=1000608167614"
+    },
+    {
+      "startTime": 1168.204,
+      "title": "Clandestiny",
+      "url": "https://en.wikipedia.org/wiki/Clandestiny",
+      "img": "https://upload.wikimedia.org/wikipedia/en/d/d5/Clandestiny_Coverart.png"
+    },
+    {
+      "startTime": 1299.744,
+      "title": "Terje Høiback",
+      "url": "https://podcasts.apple.com/no/podcast/spillegal/id1643972851",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/30/a1/f7/30a1f7c5-cdab-c4ab-2054-445448c8574c/mza_11953423122325021749.jpg/600x600bb.jpg"
+    },
+    {
+      "startTime": 1428.319,
+      "title": "Tunnel B1",
+      "url": "https://en.wikipedia.org/wiki/Tunnel_B1",
+      "img": "https://upload.wikimedia.org/wikipedia/en/c/cd/Tunnel_B1_Cover.jpg"
+    },
+    {
+      "startTime": 1480.727,
+      "title": "Death Rally",
+      "url": "https://en.wikipedia.org/wiki/Death_Rally",
+      "img": "https://upload.wikimedia.org/wikipedia/en/5/5b/Death_Rally_cover.jpg"
+    },
+    {
+      "startTime": 1610.335,
+      "title": "Descent II",
+      "url": "https://en.wikipedia.org/wiki/Descent_II",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/a9/Descent_II_cover_art.png"
+    },
+    {
+      "startTime": 1719.301,
+      "title": "The Elder Scrolls II: Daggerfall",
+      "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_II:_Daggerfall",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/a4/Daggerfall_Cover_art.gif"
+    },
+    {
+      "startTime": 1961.319,
+      "title": "Remi Jakobsen"
+    },
+    {
+      "startTime": 2071.665,
+      "title": "Quake",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/quake.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/quake-med-ketil-espen%C3%A6s/id1502143710?i=1000523620558"
+    },
+    {
+      "startTime": 2322.686,
+      "title": "Destruction Derby 2",
+      "url": "https://en.wikipedia.org/wiki/Destruction_Derby_2",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/03/Destruction_Derby_2_Coverart.png"
+    },
+    {
+      "startTime": 2406.12,
+      "title": "Tomb Raider",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/tomb_raider9qsqd.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/tomb-raider-med-anders-ekroll/id1502143710?i=1000701553498"
+    },
+    {
+      "startTime": 2646.147,
+      "title": "Doom 2D",
+      "img": "https://mcdn.podbean.com/mf/web/89ghnn/DOOM_square_downsize.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/doom-med-j%C3%A5ddi/id1502143710?i=1000542680223"
+    },
+    {
+      "startTime": 2717.561,
+      "title": "Neverfjord"
+    },
+    {
+      "startTime": 2837.176,
+      "title": "Time Commando",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TimeCommando_contrsst.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/time-commando/id1502143710?i=1000470620640"
+    },
+    {
+      "startTime": 3019.323,
+      "title": "Full Tilt! Pinball",
+      "url": "https://en.wikipedia.org/wiki/Full_Tilt!_Pinball",
+      "img": "https://upload.wikimedia.org/wikipedia/en/e/e0/Full_Tilt%21_Pinball_coverart.png"
+    },
+    {
+      "startTime": 3121.557,
+      "title": "Martin Gjesdal",
+      "url": "https://podcasts.apple.com/no/podcast/diskettkameratene/id1824719119",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e6/6c/67/e66c675c-6bb2-4b37-61d9-95655ab79c92/mza_13024612622505210909.jpg/600x600bb.jpg"
+    },
+    {
+      "startTime": 3200.354,
+      "title": "Quake",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/quake.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/quake-med-ketil-espen%C3%A6s/id1502143710?i=1000523620558"
+    },
+    {
+      "startTime": 3342.267,
+      "title": "Indiana Jones and His Desktop Adventures",
+      "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_His_Desktop_Adventures",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/0b/Indiana_Jones_and_His_Desktop_Adventures_Coverart.png"
+    },
+    {
+      "startTime": 3521.426,
+      "title": "Leisure Suit Larry: Love for Sail!",
+      "url": "https://www.mobygames.com/game/32876"
+    },
+    {
+      "startTime": 3651.21,
+      "title": "Helge Børresen"
+    },
+    {
+      "startTime": 3801.857,
+      "title": "Toonstruck",
+      "url": "https://en.wikipedia.org/wiki/Toonstruck",
+      "img": "https://upload.wikimedia.org/wikipedia/en/6/67/Toonstruck-European-Cover.jpg"
+    },
+    {
+      "startTime": 3894.699,
+      "title": "Big Red Racing",
+      "url": "https://en.wikipedia.org/wiki/Big_Red_Racing",
+      "img": "https://upload.wikimedia.org/wikipedia/en/2/25/Big_Red_Racing_PC_title.png"
+    },
+    {
+      "startTime": 4062.513,
+      "title": "MechWarrior 2: Mercenaries",
+      "url": "https://en.wikipedia.org/wiki/MechWarrior_2:_Mercenaries",
+      "img": "https://upload.wikimedia.org/wikipedia/en/e/ea/MechWarrior_2_Merc_cover.jpg"
+    },
+    {
+      "startTime": 4187.974,
+      "title": "Håkon Puntervold",
+      "url": "https://podcasts.apple.com/no/podcast/sp%C3%A6ll/id1498119699",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/50/d6/26/50d626d7-d159-6ba3-2d0f-556fb1a1a6fa/mza_3141443645271219559.jpg/600x600bb.jpg"
+    },
+    {
+      "startTime": 4277.93,
+      "title": "Death Rally",
+      "url": "https://en.wikipedia.org/wiki/Death_Rally",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/5/5b/Death_Rally_cover.jpg"
+    },
+    {
+      "startTime": 4322.837,
+      "title": "Monster Truck Madness",
+      "url": "https://en.wikipedia.org/wiki/Monster_Truck_Madness",
+      "img": "https://upload.wikimedia.org/wikipedia/en/1/18/Monster_Truck_Madness_BoxArt.gif"
+    },
+    {
+      "startTime": 4416.813,
+      "title": "Command & Conquer: The Covert Operations",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/C_C8czfu.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/command-conquer-tiberian-dawn/id1502143710?i=1000480110082"
+    },
+    {
+      "startTime": 4543.835,
+      "title": "Orion Burger",
+      "url": "https://en.wikipedia.org/wiki/Orion_Burger",
+      "img": "https://upload.wikimedia.org/wikipedia/en/9/9f/Orion_Burger_cover.jpg"
+    },
+    {
+      "startTime": 4678.753,
+      "title": "Erlend Fiddan"
+    },
+    {
+      "startTime": 4822.663,
+      "title": "Sid Meier's Civilization II",
+      "url": "https://en.wikipedia.org/wiki/Civilization_II",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/73/Civ2boxart.jpg"
+    },
+    {
+      "startTime": 4977.952,
+      "title": "Road Rash",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/RoadRash_ua2ab7.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/road-rash/id1502143710?i=1000561533442"
+    },
+    {
+      "startTime": 5126.92,
+      "title": "Syndicate Wars",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/syndicate.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/syndicate-med-anders-ekroll/id1502143710?i=1000613959242"
+    },
+    {
+      "startTime": 5240.77,
+      "title": "Resident Evil",
+      "url": "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/a6/Resident_Evil_1_cover.png"
+    },
+    {
+      "startTime": 5456.889,
+      "title": "Eirik Gjerløw",
+      "url": "https://en.wikipedia.org/wiki/Civilization_II",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/73/Civ2boxart.jpg"
+    },
+    {
+      "startTime": 5547.367,
+      "title": "The Neverhood",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/The_Neverhood94qg2.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-neverhood-med-eirik-gjerl%C3%B8w/id1502143710?i=1000535139089"
+    },
+    {
+      "startTime": 5642.738,
+      "title": "Armikrog",
+      "url": "https://en.wikipedia.org/wiki/Armikrog",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/5/57/Armikrog_cover.jpg"
+    },
+    {
+      "startTime": 5701.489,
+      "title": "Maxis' Sim-spill"
+    },
+    {
+      "startTime": 5763.203,
+      "title": "Adrian Haugen",
+      "url": "https://podcasts.apple.com/no/podcast/sp%C3%A6ll/id1498119699",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/50/d6/26/50d626d7-d159-6ba3-2d0f-556fb1a1a6fa/mza_3141443645271219559.jpg/600x600bb.jpg"
+    },
+    {
+      "startTime": 5839.948,
+      "title": "Command & Conquer: Red Alert",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/C_C_RA2a8to4.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/command-conquer-red-alert-med-aleksander-og-jostein/id1502143710?i=1000513906622"
+    },
+    {
+      "startTime": 5887.567,
+      "title": "Heretic: Shadow of the Serpent Riders",
+      "url": "https://store.steampowered.com/app/2390/",
+      "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2390/library_600x900_2x.jpg"
+    },
+    {
+      "startTime": 5981.784,
+      "title": "The Need for Speed: Special Edition",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/NFS.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-need-for-speed-med-erlend-fiddan/id1502143710?i=1000684672024"
+    },
+    {
+      "startTime": 6107.444,
+      "title": "Earthworm Jim",
+      "url": "https://www.mobygames.com/game/5131"
+    },
+    {
+      "startTime": 6209.146,
+      "title": "Audun Rodem"
+    },
+    {
+      "startTime": 6282.888,
+      "title": "Broken Sword: The Shadow of the Templars",
+      "url": "https://en.wikipedia.org/wiki/Broken_Sword:_The_Shadow_of_the_Templars",
+      "img": "https://upload.wikimedia.org/wikipedia/en/5/58/Broken_Sword_1_cover.png"
+    },
+    {
+      "startTime": 6409.345,
+      "title": "Duke Nukem 3D",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Duke3D.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/duke-nukem-3d-med-%C3%B8ystein-henriksen-og-thorbj%C3%B8rn-hope/id1502143710?i=1000716091644"
+    },
+    {
+      "startTime": 6539.891,
+      "title": "The Pandora Directive",
+      "url": "https://en.wikipedia.org/wiki/The_Pandora_Directive",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/0b/PandoraBoxArtWiki1.jpg"
+    },
+    {
+      "startTime": 6720.714,
+      "title": "André Nordstrand",
+      "url": "https://podcasts.apple.com/no/podcast/pappskaller/id1850792466",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/62/9f/76/629f76c8-4024-ec5e-a972-3c00cbdb2ea6/mza_3872716174584424471.jpg/600x600bb.jpg"
+    },
+    {
+      "startTime": 6794.389,
+      "title": "Wing Commander IV: The Price of Freedom",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/wing_commander6ok2l.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/wing-commander-med-jostein-hakestad/id1502143710?i=1000474253096"
+    },
+    {
+      "startTime": 6958.87,
+      "title": "Rise 2: Resurrection",
+      "url": "https://en.wikipedia.org/wiki/Rise_2:_Resurrection",
+      "img": "https://upload.wikimedia.org/wikipedia/en/d/d5/Rise_2_cover.jpg"
+    },
+    {
+      "startTime": 7028.655,
+      "title": "Transport Tycoon Deluxe",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/ttd.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/transport-tycoon/id1502143710?i=1000533516386"
+    },
+    {
+      "startTime": 7172.693,
+      "title": "Andreas Hedemann",
+      "url": "https://podcasts.apple.com/no/podcast/nerdelandslaget/id1458890552",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e3/80/e0/e380e0dc-8716-e5c3-7299-f4f32ab4741c/mza_7331382636256948489.jpeg/600x600bb.jpg"
+    },
+    {
+      "startTime": 7238.91,
+      "title": "Duke Nukem 3D",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Duke3D.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/duke-nukem-3d-med-%C3%B8ystein-henriksen-og-thorbj%C3%B8rn-hope/id1502143710?i=1000716091644"
+    },
+    {
+      "startTime": 7253.981,
+      "title": "The Settlers II: Veni, Vidi, Vici",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/Settlers.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/the-settlers-ii-veni-vidi-vici-med-erlend-fiddan/id1502143710?i=1000653875714"
+    },
+    {
+      "startTime": 7397.167,
+      "title": "Roar Granevang"
+    },
+    {
+      "startTime": 7485.932,
+      "title": "fheroes2",
+      "url": "https://ihhub.github.io/fheroes2/",
+      "toc": false
+    },
+    {
+      "startTime": 7561.486,
+      "title": "Super Street Fighter II",
+      "url": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/7c/SSF2_US_flyer.png"
+    },
+    {
+      "startTime": 7664.857,
+      "title": "Bubble Bobble also featuring Rainbow Islands",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/bubbob.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/bubble-bobble-med-anette-j%C3%B8sendal/id1502143710?i=1000550266464"
+    },
+    {
+      "startTime": 7724.103,
+      "title": "Mats Lindh"
+    },
+    {
+      "startTime": 7802.74,
+      "title": "Big Red Racing",
+      "url": "https://en.wikipedia.org/wiki/Big_Red_Racing",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/2/25/Big_Red_Racing_PC_title.png"
+    },
+    {
+      "startTime": 7845.753,
+      "title": "Hans Arne Jacobsen"
+    },
+    {
+      "startTime": 7884.444,
+      "title": "Close Combat",
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/close_combat_gjc49p.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/close-combat-med-hans-arne-jacobsen/id1502143710?i=1000763762747"
+    },
+    {
+      "startTime": 7937.1,
+      "title": "Star Trek: Klingon",
+      "url": "https://en.wikipedia.org/wiki/Star_Trek:_Klingon",
+      "img": "https://upload.wikimedia.org/wikipedia/en/3/34/Star_Trek_Klingon_cover.png"
+    },
+    {
+      "startTime": 7973.425,
+      "title": "Hind",
+      "url": "https://en.wikipedia.org/wiki/Hind_(video_game)",
+      "img": "https://upload.wikimedia.org/wikipedia/en/4/4e/Hind_cover.jpg"
+    },
+    {
+      "startTime": 8029.361,
+      "title": "Aleksikon"
+    },
+    {
+      "startTime": 8202.786,
+      "title": "Kommentarer fra sosiale medier",
+      "img": "https://mrmamen.github.io/podcast-feed-updater/chapters/images/social_media.jpg"
+    },
+    {
+      "startTime": 8497.105,
+      "title": "Beste mobyscores"
+    },
+    {
+      "startTime": 8524.739,
+      "title": "Grand Prix II",
+      "url": "https://en.wikipedia.org/wiki/Grand_Prix_2",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/c/c6/Grand_Prix_2_Coverart.png"
+    },
+    {
+      "startTime": 8573.536,
+      "title": "Command & Conquer: Red Alert",
+      "toc": false,
+      "img": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/C_C_RA2a8to4.jpg",
+      "url": "https://podcasts.apple.com/no/podcast/command-conquer-red-alert-med-aleksander-og-jostein/id1502143710?i=1000513906622"
+    },
+    {
+      "startTime": 8579.264,
+      "title": "Links LS: Legends in Sports",
+      "url": "https://www.mobygames.com/game/6208",
+      "toc": false
+    },
+    {
+      "startTime": 8638.616,
+      "title": "Mega Man X",
+      "url": "https://en.wikipedia.org/wiki/Mega_Man_X_(video_game)",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/f/f1/Mega_Man_X_Coverart.png"
+    },
+    {
+      "startTime": 8673.474,
+      "title": "The Pandora Directive",
+      "url": "https://en.wikipedia.org/wiki/The_Pandora_Directive",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/0b/PandoraBoxArtWiki1.jpg"
+    },
+    {
+      "startTime": 8683.13,
+      "title": "Puyo Puyo 2",
+      "url": "https://en.wikipedia.org/wiki/Puyo_Puyo_2",
+      "toc": false,
+      "img": "https://upload.wikimedia.org/wikipedia/en/9/9c/Puyo_Puyo_2_PS_cover_art.jpg"
+    },
+    {
+      "startTime": 8731.898,
+      "title": "Sigve kårer 1996s beste spill",
+      "url": "https://en.wikipedia.org/wiki/The_Settlers_II",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/7e/Settlers_2_cover.png"
+    },
+    {
+      "startTime": 8911.111,
+      "title": "Mamen kårer 1996s beste spill",
+      "url": "https://en.wikipedia.org/wiki/The_Neverhood",
+      "img": "https://upload.wikimedia.org/wikipedia/en/1/12/The_Neverhood_-_box_art.jpg"
+    },
+    {
+      "startTime": 8989.925,
+      "title": "Takk for i år!"
+    }
+  ]
+}
