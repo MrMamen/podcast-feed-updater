@@ -9,7 +9,7 @@
     <description>En retrospillpodcast med utelukkende fokus på gamle PC-spill. Vi prater om både legendariske DOS-spill fra 80-tallet, og obskure Windows-spill fra 90-tallet. Våre Amiga-venner sier det er mange godbiter fra deres sfære også. Vi håper dere koser dere med nostalgien og lærer litt underveis.</description>
     <pubDate>Mon, 14 Dec 2026 07:50:13 +0100</pubDate>
     <generator>podcast-feed-updater v1.0 (enriched from Podbean)</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 16:31:04 +0100</lastBuildDate><language>no</language>
+    <lastBuildDate>Wed, 16 Dec 2026 00:57:37 +0100</lastBuildDate><language>no</language>
     <spotify:countryOfOrigin>no</spotify:countryOfOrigin>
     <copyright>Copyright 2026 All Rights Reserved</copyright>
     <category>Leisure:Video Games</category>
@@ -53,8 +53,8 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>14</itunes:season>
         <itunes:episode>141</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cd_spill_1996.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/kz9b2639bxc7kv9z/1996.vtt?v=6b1dd882-33cfe" type="text/vtt" language="no"/>
-        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1996_chapters.json?v=83fdba13" type="application/json"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cd_spill_1996_bt4ke5.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/kz9b2639bxc7kv9z/1996.vtt?v=6b1dd882-33cfe" type="text/vtt" language="no"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1996_chapters.json?v=641b01ed" type="application/json"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="6 (#141)">141</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/adrian-haugen-107tZxOga4">Adrian Haugen</podcast:person>
@@ -93,7 +93,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:episode>140</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
         <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/cdSPILL1986.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/2m72tpzsdm26uh2t/1986.vtt?v=6b0d45da-27c1d" type="text/vtt" language="no"/>
-        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1986_chapters.json?v=c6bd5f09" type="application/json"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/1986_chapters.json?v=2312be96" type="application/json"/>
         <podcast:season name="Høst 2026">14</podcast:season>
         <podcast:episode display="5 (#140)">140</podcast:episode>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/jan-anders-ekroll-107tekt7yb">Anders Ekroll</podcast:person>
@@ -227,8 +227,8 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>13</itunes:season>
         <itunes:episode>135</itunes:episode>
         <itunes:episodeType>full</itunes:episodeType>
-        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/test-drive-iii-the-passion.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/vszgmj4mne7avyds/TestDrive3.vtt?v=6afc02b7-14972" type="text/vtt" language="no"/>
-        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/td3_chapters.json?v=2ce78ee6" type="application/json"/>
+        <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/TestDrive_ginpqz.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/vszgmj4mne7avyds/TestDrive3.vtt?v=6afc02b7-14972" type="text/vtt" language="no"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/td3_chapters.json?v=b0f4d3a9" type="application/json"/>
         <podcast:season name="Vår 2026">13</podcast:season>
         <podcast:episode display="13 (#135)">135</podcast:episode><podcast:socialInteract protocol="atproto" uri="at://did:plc:5aqf36gcpdex4ld7hpkuxgln/app.bsky.feed.post/3mpxnn7xbbs2r" accountId="@cdspill.bsky.social" accountUrl="https://bsky.app/profile/cdspill.bsky.social" priority="1"/></item>
     <item>
@@ -252,7 +252,7 @@ Følg oss gjerne på &lt;a href='https://bsky.app/profile/cdspill.bsky.social'&g
         <itunes:season>13</itunes:season>
                 <itunes:episodeType>bonus</itunes:episodeType>
         <itunes:image href="https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7653866/tiltcast5.jpg"/><podcast:transcript url="https://mcdn.podbean.com/mf/web/pfkjhmqsag2wgtht/TILTcast5.vtt?v=6a385bd5-d818" type="text/vtt" language="no"/>
-        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/TILTcast5_chapters.json?v=937aa78a" type="application/json"/>
+        <podcast:chapters url="https://mrmamen.github.io/podcast-feed-updater/chapters/TILTcast5_chapters.json?v=1b02c6c0" type="application/json"/>
         <podcast:season name="Vår 2026">13</podcast:season>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/adrian-haugen-107tZxOga4">Adrian Haugen</podcast:person>
         <podcast:person role="guest" href="https://www.podchaser.com/creators/hakon-puntervold-107tZxOga5">Håkon Puntervold</podcast:person>
